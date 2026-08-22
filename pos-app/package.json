@@ -1,0 +1,76 @@
+{
+  "name": "pos-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Supermarket POS / caisse application",
+  "main": "dist-electron/electron/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build:renderer": "vite build",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "build": "npm run build:renderer && npm run build:electron",
+    "start": "npm run build && electron .",
+    "electron:dev": "npm run build:electron && electron .",
+    "import-data": "tsc -p tsconfig.electron.json && node dist-electron/electron/importData.js",
+    "build:archive": "tsc -p tsconfig.electron.json && node dist-electron/electron/buildArchive.js",
+    "dist": "npm run build && npm run build:archive && electron-builder --win nsis",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsbarcode": "^3.12.3",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sql.js": "^1.11.0",
+    "zustand": "^4.5.5"
+  },
+  "build": {
+    "appId": "com.caissepos.app",
+    "productName": "Caisse POS",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "shared/schema.sql",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/catalog.enc",
+        "to": "catalog.enc"
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.5.5",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@types/sql.js": "^1.4.11",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.20",
+    "electron": "^32.0.1",
+    "electron-builder": "^26.15.3",
+    "postcss": "^8.4.45",
+    "tailwindcss": "^3.4.10",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.2",
+    "vitest": "^2.0.5"
+  }
+}

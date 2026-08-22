@@ -1,0 +1,5038 @@
+[
+  {
+    "name": "PUNCH orange",
+    "description": "La bouteille de 1.5L",
+    "link": "https://www.carrefour.tn/punch-orange-6191534802254.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191534802254-1.webp",
+    "sku": "6191534802254",
+    "price": 3.3,
+    "discount_price": 2.79,
+    "discount_amount": 0.51,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "PUNCH",
+    "rating": null,
+    "categories": [
+      "Boissons",
+      "Boissons Gazeuses",
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio",
+      "Les Promotions du Moment",
+      "Les Produits Alimentaires",
+      "Boisson"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191534802254-1.webp"
+    ],
+    "full_description": "Description Boisson gazeuse"
+  },
+  {
+    "name": "Biscuits prouta whey protéine",
+    "description": "",
+    "link": "https://www.carrefour.tn/biscuits-prouta-whey-proteine-6191307402551.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191307402551_1_1.webp",
+    "sku": "6191307402551",
+    "price": 4.55,
+    "discount_price": 3.5,
+    "discount_amount": 1.05,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LBM",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Biscuits",
+      "Biscuits secs et sablés"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191307402551_1_1_1.webp"
+    ],
+    "full_description": "Le paquet de 115g"
+  },
+  {
+    "name": "Céréales granola au chocolat, dattes et noisettes",
+    "description": "Le sachet de 300g",
+    "link": "https://www.carrefour.tn/cereales-granola-au-chocolat-dattes-et-noisettes-6191309700365.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191309700365_1.webp",
+    "sku": "6191309700365",
+    "price": 12.59,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "KARTAGO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191309700365_1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191309700365_2.webp"
+    ],
+    "full_description": "100% naturelle, sans sucre ajouté et riche en fibres"
+  },
+  {
+    "name": "Céréales granola fruits secs et amandes",
+    "description": "Le sachet de 100g",
+    "link": "https://www.carrefour.tn/cereales-granola-fruits-secs-et-amandes-6191309700358.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191309700358_1.webp",
+    "sku": "6191309700358",
+    "price": 12.59,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "KARTAGO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191309700358_1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191309700358_2.webp"
+    ],
+    "full_description": "100% naturelle, sans sucre ajouté et riche en fibres"
+  },
+  {
+    "name": "Céréales granola aux 4 graines",
+    "description": "Le sachet de 300g",
+    "link": "https://www.carrefour.tn/cereales-granola-aux-4-graines-6191309700341.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191309700341_1.webp",
+    "sku": "6191309700341",
+    "price": 12.59,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Petit Déjeuner",
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191309700341_1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191309700341_1_1.webp"
+    ],
+    "full_description": "100% naturelle, sans sucre ajouté et riche en fibres"
+  },
+  {
+    "name": "Boisson végétale",
+    "description": "La brique de 1L Goût délicieux d’amandes et d’avoine 100% végétalien Enrichi en vitamines : B6,B12,D et E Sans sucre ajouté Naturellement sans lactose A un emballage écologique, biodégradable et une empreinte carbone réduite Pauvre en sel et en acides gras saturés",
+    "link": "https://www.carrefour.tn/boisson-vegetale-5900617041005.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900617041005-1_3.webp",
+    "sku": "5900617041005",
+    "price": 13.95,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LOVEGE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900617041005-1_3.webp"
+    ],
+    "full_description": "Le lait LOVEGE est une boisson végétale aux amandes crémeuse et avoine sans produits laitiers et à base de plantes. Riche en nutriments comme la vitamine E et les minéraux, le LOVEGE Amande est parfait pour ceux qui recherchent une alimentation saine et délicieuse. Le tableau des valeurs nutritionnelles Energie 233KJ/56 Kcal Graisse 2,8 g Saturation 0,3 g Les glucides 6,0 g Sucre 4,1 g Fibre 0,6 g Protéine 1,3 g Sel 0,06 g Vitamine B6 0,11 mg Vitamine B12 0.19 ug Vitamine D 0.38 ug Eau, avoine 11,5% Un lait bio aux vertus des amandes et de l'avoine Le lait Lovege Amandes et Avoine est le mariage parfait de deux puissances nutritionnelles. Les amandes apportent leur goût riche et distinctif, tandis que l'avoine ajoute une touche réconfortante et saine. Cette combinaison gagnante offre une boisson satisfaisante qui nourrit votre corps et satisfait vos envies. 100% végétalien Que vous soyez intolérant au lactose, que vous suiviez un mode de vie à base de plantes ou que vous recherchiez simplement une option délicieuse et nutritive, le lait végétal Lovege Amande et Avoine est la réponse. Avec son mélange unique de saveurs, il offre un choix polyvalent pour ceux qui recherchent une alternative à base de plantes qui ne fait aucun compromis sur le goût ou les bienfaits pour la santé. Je commande mon lait végétal LOVEGE au meilleur prix en Tunisie sur Carrefour.tn Vous voulez une boisson bio riche en vitamines ? Carrefour.tn pense à vous et vous propose le lait LOVEGE Amandes et Avoine . Pour faciliter votre achat, on met à votre disposition la possibilité de vous faire livrer votre brique de lait ou de la récupérer dans les points collect ou drive des magasins Carrefour."
+  },
+  {
+    "name": "Boisson végétale",
+    "description": "La brique de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegetale-5900617041067.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900617041067.webp",
+    "sku": "5900617041067",
+    "price": 14.95,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LOVEGE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900617041067.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Boisson vegan à l'avoine sans sucre Barsita",
+    "description": "Le paquet de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegan-lavoine-sans-sucre-barsite-5900617041289.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900617041289_1.webp",
+    "sku": "5900617041289",
+    "price": 15.7,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LOVEGE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900617041289_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Boisson vegan avoine caramel salé",
+    "description": "La bouteille de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegan-avoine-caramel-sale-5900617044419.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900617044419.webp",
+    "sku": "5900617044419",
+    "price": 14.95,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LOVEGE",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Biscuits",
+      "Biscuits secs et sablés",
+      "Bio, Sans Gluten et Diététique",
+      "Bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900617044419.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Boisson végétale avoine calcium bio - BJORG",
+    "description": "La brique de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegetale-avoine-calcium-bio-bjorg-3229820792132.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3229820792132-1_1_1.webp",
+    "sku": "3229820792132",
+    "price": 18.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BJORG",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3229820792132-1_1_1.webp"
+    ],
+    "full_description": "Boisson bio à base d'avoine, stérilisée UHT Issue à 88% de matière végétale"
+  },
+  {
+    "name": "Boisson végétale riz bio",
+    "description": "La brique de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegetale-riz-bio-3229820112015.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3229820112015-1_1.webp",
+    "sku": "3229820112015",
+    "price": 13.59,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BJORG",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3229820112015-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Lait d’amande Bio - BJORG",
+    "description": "La brique de 1L 100% végétal Riche en calcium Pauvre en acides gras saturés",
+    "link": "https://www.carrefour.tn/lait-damande-bio-bjorg-3229820787008.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3229820787008.webp",
+    "sku": "3229820787008",
+    "price": 21.59,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BJORG",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3229820787008.webp"
+    ],
+    "full_description": "Petit-déjeuner avec Lait d'Amande Bjorg Petit-déjeuner équilibré avec le lait d'amande bio Bjorg Présentation du produit Caractéristique Détail Type de produit Lait d'amande bio Marque Bjorg Atout principal Une alternative savoureuse et nutritive pour bien démarrer la journée. Valeurs nutritionnelles (pour 100 ml) Nutriment Quantité Valeur énergétique 41 kcal Matières grasses 1.9 g - Dont acides gras saturés 0.3 g Glucides 5.4 g - Dont sucres 4 g Protéines 0.5 g Sel 0.05 g Public cible du lait d'amande Bjorg Catégorie Explication Personnes intolérantes au lactose Alternative idéale au lait de vache pour ceux qui ne digèrent pas le lactose. Végétaliens et végétariens Convient aux régimes sans produits d'origine animale. Personnes soucieuses de leur santé Faible en calories et en graisses saturées, tout en étant une source de vitamines et minéraux. Amateurs de saveurs douces Goût légèrement sucré grâce aux sucres de canne. Recette de matcha latte au lait d'amande Ingrédients : 1 cuillère à café de poudre de matcha (de haute qualité) 1/2 tasse d'eau chaude (80°C) 1/2 tasse de lait d'amande Bjorg 1-2 cuillères à soupe de sirop d'érable ou de miel Instructions : Tamisez la poudre de matcha dans une tasse pour éviter les grumeaux. Ajoutez l’eau chaude et mélangez jusqu’à obtenir une texture lisse et mousseuse. Chauffez le lait d’amande sans le faire bouillir, puis ajoutez-le au mélange. Sucrez avec du sirop d’érable ou du miel selon vos goûts. Servez chaud et savourez ! Commande en ligne Découvrez la boisson végétale à l'amande de Bjorg, disponible chez Carrefour.tn, pour une alternative délicieuse et saine au lait traditionnel. Commandez dès aujourd'hui et profitez de nos diverses modalités de livraison."
+  },
+  {
+    "name": "Sucre complet bio à la cannelle",
+    "description": "Le paquet de 1Kg",
+    "link": "https://www.carrefour.tn/sucre-complet-bio-a-la-cannelle-6194014010613.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194014010613-1.webp",
+    "sku": "6194014010613",
+    "price": 15.43,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LE TIGRE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194014010613-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Sucre Sucrevia Nature Stevia",
+    "description": "Le paquet de 90g Extrait de la plante de stevia 100% naturel sans calorie Produit diabétique 60 buchettes par boite",
+    "link": "https://www.carrefour.tn/sucre-sucrevia-nature-stevia-6194014010668.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194014010668-1.webp",
+    "sku": "6194014010668",
+    "price": 14.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "STEVIA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194014010668-1.webp"
+    ],
+    "full_description": "Le sucre Sucrevia Stevia est un produit 100% naturel extrait de la plante du même nom qui représente une herbe sucrée et vivace originaire du Paraguay et assez bien répandue au Brésil et en Argentine. Ce paquet de sucre à 90g est une option sucrée et naturelle pour les personnes diabétique et ceux qui cherchent à réduire leur consommation de sucre traditionnel en leur offrant une douceur intense sans les calories supplémentaires. Les valeurs nutritionnelles du sucre Sucrevia Stevia Pour 1 stick (2 g) Pour 100 g Valeur énergétique 0,08 KJ 4,76 KJ Protéines 0 g 0,01 g Les glucides 1,48 g 98,40 g Les lipides 0 g 0 g Comment utiliser le sucre naturel Stevia ? La plante de stévia possède un pouvoir édulcorant qui donne à son sucre une douceur intense, soit un niveau plus sucré que le sucre traditionnel. il est donc recommandé de l'utiliser en quantités réduites. En mettant des petites doses, le goût légèrement réglissé devient à peine perceptible. Pour qui ? Le sucre naturel stévia ne contient pas de glycémie et est utilisé principalement par les personnes qui souffrent de diabète et qui suivent un régime alimentaire pour ne pas grossir. Je commande mon paquet de sucre Sucrevia Stevia au meilleur prix en Tunisie sur Carrefour.tn Voulez vous consommez vos boissons et vos desserts avec un sucre 100% naturel ? Carrefour.tn vous propose le paquet de 90g de sucre naturel Sucrevia Stevia et ses 60 buchettes. Pour simplifier votre expérience d’achat, nous vous offrons la possibilité de vous faire livrer la commande ou de la récupérer dans les points collecte ou drive des magasins Carrefour."
+  },
+  {
+    "name": "Biscuits à la vanille sans sucre Diet Nature",
+    "description": "Le paquet de 210g",
+    "link": "https://www.carrefour.tn/biscuits-a-la-vanille-sans-sucre-diet-nature-8008698005286.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8008698005286-1_1_1.webp",
+    "sku": "8008698005286",
+    "price": 12.45,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8008698005286-1_1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits chocolat noir sans gluten",
+    "description": "Le paquet de 150g",
+    "link": "https://www.carrefour.tn/biscuits-chocolat-noir-sans-gluten-8008698005347.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/800698005347-1.webp",
+    "sku": "8008698005347",
+    "price": 13.24,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/800698005347-1.webp"
+    ],
+    "full_description": "Description"
+  },
+  {
+    "name": "Boisson végétale",
+    "description": "La brique de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegetale-8019428007005.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8019428007005-1.webp",
+    "sku": "8019428007005",
+    "price": 17.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "THE BRIDGE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8019428007005-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits 33% matière grasse Digestive",
+    "description": "La  paquet de 300g",
+    "link": "https://www.carrefour.tn/sirop-de-dattes-bio-8410376016857.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376016857_-1_2.webp",
+    "sku": "8410376016857",
+    "price": 10.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376016857_-1_2.webp"
+    ],
+    "full_description": "Description"
+  },
+  {
+    "name": "Biscuits Digestive Muesli",
+    "description": "Le paquet de 365g",
+    "link": "https://www.carrefour.tn/biscuits-digestive-muesli-8410376026979.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376026979-1.webp",
+    "sku": "8410376026979",
+    "price": 12.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376026979-1.webp"
+    ],
+    "full_description": "Description"
+  },
+  {
+    "name": "Sucre de canne bio",
+    "description": "Le paquet de 1Kg",
+    "link": "https://www.carrefour.tn/biscuits-8412170005761.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170005761-1.webp",
+    "sku": "8412170005761",
+    "price": 19.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170005761-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170005761-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits cookies CookiSanas",
+    "description": "Le paquet de 150g",
+    "link": "https://www.carrefour.tn/biscuits-cookies-cookisanas-8412170025806.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170025806-1.webp",
+    "sku": "8412170025806",
+    "price": 7.79,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170025806-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170025806-2.webp"
+    ],
+    "full_description": "Description"
+  },
+  {
+    "name": "Edulcorant 100% végétale",
+    "description": "Le flacon de 90ml",
+    "link": "https://www.carrefour.tn/biscuits-digestifs-33-matiere-grasse-8412170033665.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170033665-1.webp",
+    "sku": "8412170033665",
+    "price": 29.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "STEVIA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Digestif",
+      "Digestif Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170033665-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sans gluten Noglut Salty",
+    "description": "Le paquet de 100g",
+    "link": "https://www.carrefour.tn/toast-leger-sans-gluten-8412170035232.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170035232-1_2_1.webp",
+    "sku": "8412170035232",
+    "price": 5.97,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170035232-1_2_1.webp"
+    ],
+    "full_description": "Description"
+  },
+  {
+    "name": "Biscottes au son sans sel et sans sucre ajouté",
+    "description": "Le paquet de 240g",
+    "link": "https://www.carrefour.tn/biscottes-au-son-sans-sel-et-sans-sucre-ajoute-6194001710564.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194001710564-1_1.webp",
+    "sku": "6194001710564",
+    "price": 3.75,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SOBISCOTTES",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194001710564-1_1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194001710564-2_1.webp"
+    ],
+    "full_description": "Le lot de 26 biscottes"
+  },
+  {
+    "name": "Chamia light sans sucre ajouté",
+    "description": "La boite de 550g",
+    "link": "https://www.carrefour.tn/chamia-light-sans-sucre-ajoute-6194017506717.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194017506717-1.webp",
+    "sku": "6194017506717",
+    "price": 16.01,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LE MOULIN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194017506717-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Lait concentré sans sucre",
+    "description": "La boîte de 410g",
+    "link": "https://www.carrefour.tn/lait-concentre-sans-sucre-4003490018858.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/4/0/4003490018858-1_1_1_2.webp",
+    "sku": "4003490018858",
+    "price": 8.29,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "KOTIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/4/0/4003490018858-1_1_1_2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits au cacao sans gluten Digestive",
+    "description": "Le paquet de 200g",
+    "link": "https://www.carrefour.tn/biscuits-au-cacao-sans-gluten-digestive-8412170033610.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170033610-1_2_1.webp",
+    "sku": "8412170033610",
+    "price": 10.93,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170033610-1_2_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Mélange de farine sans gluten pour gâteaux",
+    "description": "Le sachet de 1Kg",
+    "link": "https://www.carrefour.tn/melange-de-farine-sans-gluten-pour-gateaux-8008698004852.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8008698004852-1_4.webp",
+    "sku": "8008698004852",
+    "price": 21.37,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8008698004852-1_4.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Mélange de farine pour pain sans gluten",
+    "description": "Le paquet de 1Kg",
+    "link": "https://www.carrefour.tn/melange-de-farine-pour-pain-sans-gluten-8008698004807.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8008698004807-1_2.webp",
+    "sku": "8008698004807",
+    "price": 24.25,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8008698004807-1_2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Pâtes Penne SPIGA sans gluten",
+    "description": "Le paquet de 340g Produit italien Pâtes alimentaires sans gluten et de qualité supérieure composé de farine de maïs, farine de riz et d’émulsifiant E471",
+    "link": "https://www.carrefour.tn/pates-penne-spiga-sans-gluten-6194011862529.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194011862529-1_2.webp",
+    "sku": "6194011862529",
+    "price": 6.68,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SPIGA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194011862529-1_2.webp"
+    ],
+    "full_description": "Les penne Spiga sans gluten sont une excellente alternative sans gluten pour les amateurs de ce format de pâtes. Fabriquées par la marque de renommée Spiga, ces pâtes penne sont spécialement conçues pour répondre aux besoins des personnes qui suivent un régime sans gluten. Nos clients apprécient spécialement ces pennes, présents dans notre sélection d’articles sans gluten, pour leur polyvalence en cuisine. Ils peuvent, ainsi, l’utiliser dans une variété de recettes, des plats de pâtes classiques aux gratins et aux salades. Les valeurs nutritionnelles pour 100 g Valeurs énergétiques 1510 kj /356 Kcal Lipides 1,5 g Hydrates de carbone 78,6 g Glucides 0.55 g Fibres alimentaires 1,65 g Protéines 6,2 g Sel 0,01 g Idée recette de pâtes puttanesca avec les pennes sans gluten de Spiga ? Les amateurs de la cuisine italienne vont adorer cette recette. La « puttanesca » est un plat italien classique et réputé pour la rapidité de sa préparation et l’audace de ses saveurs. Mais si vous êtes sensible au gluten, il vaut mieux le tenter avec les pennes sans gluten Spiga qui vous offriront la même texture pour un goût plus prononcé de cette recette. De quels ingrédients avez-vous besoin ? 300 g de pâtes penne Spiga sans gluten 1 boite de tomates pelées 4 gousses d’ail 60 g de thon 20 g d’olives 10 g de câpres 4 cuillères à soupe d’huile d’olive 1 cuillère à café d’harissa Piment fort séché Sel et poivre Les étapes de préparation de la puttanesca au penne sans gluten Spiga Pour réaliser ce plat italien, vous devez commencer par cuire les pennes dans de l’eau bouillante et salée. Au meme temps, faites revenir pendant 2 minutes l’ail dans de l’huile d’olive dans une poêle. Rajoutez, ensuite, les tomates, puis les autres ingrédients à l’exception du thon. Une fois que les pâtes sont cuites, mélangez-les à la sauce et laissez-les mijoter pendant quelques minutes à feu doux. Rajoutez finalement le thon, mélangez le tout et passez à table. Je commande mon paquet de pates Penne sans gluten Spiga au meilleur prix en Tunisie Chez Carrefour.tn, vous pouvez commander facilement et depuis chez vous votre paquet de pennes sans gluten Spiga et les rajouter à l’ensemble de vos courses. Une fois votre panier confirmé, vous n’avez qu’à choisir le mode de paiement et de livraison le plus commode pour vous. Nos équipes se chargeront du reste !"
+  },
+  {
+    "name": "Pâtes Fusilli SPIGA sans gluten",
+    "description": "Le paquet de 340 g Produit italien Pâtes alimentaires sans gluten et de qualité supérieure Composition : farine de maïs, farine de riz, émulsifiant E471",
+    "link": "https://www.carrefour.tn/pates-fusilli-spiga-sans-gluten-6194011862536.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194011862536-1_1.webp",
+    "sku": "6194011862536",
+    "price": 6.68,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SPIGA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194011862536-1_1.webp"
+    ],
+    "full_description": "Les pâtes Fusilli sans gluten de Spiga sont une délicieuse option sans gluten pour les friands des pâtes sous cette forme spirale. D’ailleurs, les Italiens le décrivent souvent comme des « fusées » ou des « toupies » en raison de leur apparence caractéristique. Outre leur format, les fusillis sont appréciés en cuisine parce qu’ils absorbent bien les sauces, qu'elles soient légères et fraîches ou riches et crémeuses. ce qui donne une texture bien distinguée au plat de pâtes. Votre paquet de 340 g de fusilli Spiga sans gluten vous permet, entre autres, de faire des salades de pâtes et de les marier avec une grande variété d’accompagnements comme les fruits de mer, les légumes, la viande ou les fromages. Les valeurs nutritionnelles moyennes pour 100 g Valeurs énergétiques 1510 kj /356 Kcal Lipides 1,5 g Hydrates de carbone 78,6 g Glucides 0.55 g Fibres alimentaires 1,65 g Protéines 6,2 g Sel 0,01 g Comment préparer des fusilli sans gluten à la sauce tomate et aux légumes grillés Faites cuire vos pâtes à l’eau bouillante en suivant les instructions du dos du paquet Spiga. Pendant ce temps, faites griller vos légumes préférés tels que des poivrons, des courgettes et des aubergines. Dans une poêle, faites revenir de l'ail dans de l'huile d'olive, puis ajoutez des tomates concassées en conserve. Assaisonnez avec du sel, du poivre, des herbes de Provence et laissez mijoter. Une fois les fusilli sans gluten cuites, mélangez-les avec la sauce tomate et les légumes grillés. Servez chaud en garnissant le plat avec du basilic frais. Je commande mes Fusilli sans gluten Spiga à petit prix en Tunisie sur Carrefour.tn Vous êtes à la recherche de pâtes sans gluten pour votre recette de fusilli ? Carrefour.tn vous propose de découvrir les pâtes fusilli Spiga sans gluten. Le paquet de 340 g est disponible en commande en ligne directement sur le site. Ajoutez-le à votre panier et profitez d’un choix unique en matière de livraison !"
+  },
+  {
+    "name": "Spaghetti sans gluten",
+    "description": "Le paquet de 340g",
+    "link": "https://www.carrefour.tn/spaghetti-sans-gluten-6194011862512.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194011862512-1.webp",
+    "sku": "6194011862512",
+    "price": 6.29,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SPIGA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194011862512-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Langue d'oiseau sans gluten",
+    "description": "Le paquet de 340g",
+    "link": "https://www.carrefour.tn/langue-doiseau-sans-gluten-6194011862567.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194011862567-1.webp",
+    "sku": "6194011862567",
+    "price": 6.65,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SPIGA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194011862567-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194011862567-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Galette de riz sans gluten",
+    "description": "Le sachet de 125g",
+    "link": "https://www.carrefour.tn/galette-de-riz-sans-gluten-8412170019928.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170019928-1_1_1.webp",
+    "sku": "8412170019928",
+    "price": 11.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170019928-1_1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscottes riches en fibres sans sucre ajouté",
+    "description": "Le paquet de 320g",
+    "link": "https://www.carrefour.tn/biscottes-riches-en-fibres-sans-sucre-ajoute-8002590043155.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8002590043155-1_1.webp",
+    "sku": "8002590043155",
+    "price": 13.25,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "MISURA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8002590043155-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Marmelade extra de pomme Diet",
+    "description": "Le pot de 280g",
+    "link": "https://www.carrefour.tn/marmelade-extra-de-pomme-diet-8410095002063.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410095002063-1.webp",
+    "sku": "8410095002063",
+    "price": 8.65,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "HELIOS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410095002063-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410095002063-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Confiture d'oranges sans sucres ajoutés sans gluten",
+    "description": "Le pot de 325g",
+    "link": "https://www.carrefour.tn/confiture-doranges-sans-sucres-ajoutes-sans-gluten-8412170001954.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170001954-1_1.webp",
+    "sku": "8412170001954",
+    "price": 15.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170001954-1_1.webp"
+    ],
+    "full_description": "Description"
+  },
+  {
+    "name": "Pâtes coudes Spiga sans gluten n°2",
+    "description": "Le paquet de 340 g : Produit italien Pâtes alimentaires sans gluten et de qualité supérieure Composition : farine de maïs, farine de riz, émulsifiant E471",
+    "link": "https://www.carrefour.tn/pates-coudes-spiga-sans-gluten-n2-6194011862550.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194011862550-1.webp",
+    "sku": "6194011862550",
+    "price": 7.3,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SPIGA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194011862550-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194011862550-2.webp"
+    ],
+    "full_description": "Les pâtes coudes n°2 sans gluten SPIGA sont une variante de pâtes sans gluten conçues spécifiquement pour les personnes atteintes de la maladie cœliaque ou ayant une sensibilité au gluten. Ces pâtes sont de petites pâtes en forme de coude, qui sont souvent utilisées dans des plats tels que les macaronis au fromage ou les salades de pâtes. Les valeurs nutritionnelles moyennes pour 100g Valeurs énergétiques 1510 kj /356 Kcal Lipides 1,5 g Hydrates de carbone 78,6 g Glucides 0.55 g Fibres alimentaires 1,65 g Protéines 6,2 g Sel 0,01 g Mode de préparation Faire bouillir 1 litre d’eau et ajouter 5 g de sel Ajouter 100 g de pâtes Spiga , et remuer de temps en temps pendant 8 min Egoutter les pâtes, accommoder avec la sauce préparée, puis servir L’utilisation de pâtes coude n°2 SPIGA Les pâtes coudes sans gluten sont polyvalentes en cuisine. Elles peuvent être utilisées dans une variété de recettes, des classiques comme les macaronis au fromage aux salades de pâtes fraîches et colorées. Grâce à leur forme unique en coude, elles captent bien la sauce et offrent une expérience culinaire satisfaisante. Je commande mon paquet de pâtes coudes Spiga sans gluten n°2 au meilleur prix en Tunisie Voulez vous des pâtes Bio et sans gluten ? Carrefour.tn vous propose les pâtes coude n°2 sans gluten de la marque SPIGA. Vous pouvez dès lors les commander sur le site et les recevoir ou bien chez-vous ou bien dans le point retrait du magasin Carrefour le plus proche de vous !"
+  },
+  {
+    "name": "Pâtes Fell SPIGA Sans Gluten N°2",
+    "description": "Le paquet de 340g Produit italien Pâtes alimentaires sans gluten et de qualité supérieure composé de farine de maïs, farine de riz et de l’émulsifiant E471",
+    "link": "https://www.carrefour.tn/pates-fell-spiga-sans-gluten-n2-6194011862543.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194011862543-1_1.webp",
+    "sku": "6194011862543",
+    "price": 6.65,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SPIGA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194011862543-1_1.webp"
+    ],
+    "full_description": "Les pâtes Fell n°2 sans gluten de Spiga sont une excellente alternative pour les personnes souffrant d'intolérance ou de sensibilité au gluten afin de leur permettre de bien profiter d’un bon plat de pâtes tout en évitant les effets indésirables du gluten. Les valeurs nutritionnelles moyennes pour 100 g Valeurs énergétiques 1510 Kj /356 Kcal Lipides 1,5 g Hydrates de carbone 78,6 Glucides 0,55 g Fibres alimentaires 1,65 g Protéines 6,2 g Sel 0,01 g Comment préparer une salade de pâtes Fell sans gluten de Spiga Les ingrédients 300 g de Fell n°2 SPIGA 200 g de roquette 150 g de feta 2 tomates mûres 200 g d’olive noir Huile d’olive Vinaigre balsamique Sel, poivre Les étapes de préparation Faites cuire les pâtes dans l’eau bouillante Lavez et coupez les tomates en quartiers. Coupez, au même temps, la feta en petits dés Prenez un saladier et déposez vos pâtes cuites, après les avoir bien égouttées. Ajoutez vos légumes, la roquette et les olives en assaisonnant le tout avec un peu d’huile d’olive bio et du vinaigre balsamique. Mélangez bien et attendez jusqu’à ce le plat refroidisse pour servir. Bon appétit ! Je commande mon paquet de pâtes Fell Spiga sans gluten au meilleur prix en Tunisie Vous êtes une personne sensible au gluten et vous cherchez davantage de produits bio et diététiques ? Vous êtes gourmands et vous avez envie d’un bon plat de pâtes ? Carrefour.tn est là et vous présente le paquet de 340g de pâtes Fell Spiga sans gluten, le format idéal pour une bonne recette à l’italienne. Commandez votre paquet en quelques clics seulement et directement sur notre site. Choisissiez le magasin Carrefour le plus proche de vous pour récupérer votre panier ou faites-le livrer directement en bas de chez vous !"
+  },
+  {
+    "name": "Toast multicéréales sans sel et sans sucre ajouté",
+    "description": "Le paquet de 240g",
+    "link": "https://www.carrefour.tn/toast-multicereales-sans-sel-et-sans-sucre-ajoute-6191461000112.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191461000112-1.webp",
+    "sku": "6191461000112",
+    "price": 5.59,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BLÉ DORÉ",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191461000112-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191461000112-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscottes multicéréales sans sel et sans sucre ajouté",
+    "description": "Le paquet de 240g",
+    "link": "https://www.carrefour.tn/biscottes-multicereales-sans-sel-et-sans-sucre-ajoute-6194001710212.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194001710212-1_1.webp",
+    "sku": "6194001710212",
+    "price": 4.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "IROISE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194001710212-1_1.webp"
+    ],
+    "full_description": "."
+  },
+  {
+    "name": "Farine sans gluten Mix It",
+    "description": "Le sachet de 500g",
+    "link": "https://www.carrefour.tn/farine-sans-gluten-mix-it-8008698010358.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/f/a/farine-sans-gluten-mix.webp",
+    "sku": "8008698010358",
+    "price": 10.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/f/a/farine-sans-gluten-mix.webp"
+    ],
+    "full_description": "Description Sans gluten"
+  },
+  {
+    "name": "Farine de Mais",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/thon-entier-au-naturel-6194041300817.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041300817-1_4.webp",
+    "sku": "6194041300817",
+    "price": 3.28,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041300817-1_4.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Confiture de fraises sans sucre ajouté",
+    "description": "Le pot de 325g",
+    "link": "https://www.carrefour.tn/confiture-de-fraises-sans-sucre-ajoute-8412170001923.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170001923-1_1.webp",
+    "sku": "8412170001923",
+    "price": 15.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170001923-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sans sucre riche en fibres Diet Nature",
+    "description": "Le paquet de 170g",
+    "link": "https://www.carrefour.tn/biscuits-sans-sucre-riche-en-fibres-diet-nature-8410376009392.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376009392-1_2.webp",
+    "sku": "8410376009392",
+    "price": 6.25,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376009392-1_2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Huile d'olive extra vierge bio",
+    "description": "La boite de 500ml",
+    "link": "https://www.carrefour.tn/huile-dolive-extra-vierge-bio-6191461100782.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191461100782-1_1_1.webp",
+    "sku": "6191461100782",
+    "price": 12.19,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "TERROLIVA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191461100782-1_1_1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191461100782-2.webp"
+    ],
+    "full_description": "Description La boite de 500ml"
+  },
+  {
+    "name": "Huile d'olive extra vierge bio",
+    "description": "La boite de 1L",
+    "link": "https://www.carrefour.tn/huile-dolive-extra-vierge-bio-6191461100799.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191461100799-1_1.webp",
+    "sku": "6191461100799",
+    "price": 20.89,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "TERROLIVA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191461100799-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Sucre roux de canne bio en morceaux",
+    "description": "Le paquet de 1 kg 100% bio Sucre en morceaux Label : Ecocert (Certificat Ecocert SAS F-32600).",
+    "link": "https://www.carrefour.tn/sucre-roux-de-canne-bio-en-morceaux-6194014010569.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194014010569-1_1.webp",
+    "sku": "6194014010569",
+    "price": 12.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LE TIGRE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194014010569-1_1.webp"
+    ],
+    "full_description": "Description Découvrez le paquet de sucre roux de canne de la marque Le Tigre, un véritable délice issu de la canne à sucre biologique certifiée Ecocert. Récolté et directement broyé, ce sucre est le fruit d'un procédé de cristallisation unique qui préserve toute la saveur naturelle de la canne à sucre. Les valeurs nutritionnelles du sucre bio Le Tigre Pour 100 g 1 morceaux de 5 g Valeur énergétique 384 Kcal 19 Kcal Glucides 96 g 4,8 g Fer 2,8 mg (20% des AJR) 2 ,8 mg (20% des AJR) Pourquoi manger le sucre de canne bio Le Tigre ? Il est clairement possible de différencier les morceaux du sucre bio Le Tigre de ceux de n’importe quel autre sucre roux, et ce grâce à sa couleur dorée et sa saveur de canne si uniques. Il est, donc, idéal pour les personnes qui ne tolèrent pas le gout assez prononcé du sucre roux classique et préfèrent un gout moins affirmé En optant pour ce sucre de canne bio, vous privilégiez un produit non raffiné, préservant ainsi sa richesse naturelle en sels minéraux et en oligo-éléments. Une excellente façon de vous faire plaisir tout en prenant soin de votre bien-être. Je commande mon sucre roux en morceaux au meilleur prix en Tunisie sur Carrefour.tn Vous voulez ajouter une touche de douceur artisanale à vos boissons et desserts ? Carrefour.tn vous fait gouter une variété de produits d'épicerie bio. Essayez le sucre roux de canne bio signé Le Tigre et succombez à ses atouts uniques. Offrez-vous un goût authentique, respectueux de l'environnement, pour une expérience sucrée exceptionnelle à chaque instant. Faites-vous livrer votre paquet de 1Kg ou récupérez-le dans l’un des points retrait des magasins Carrefour. Confirmez votre commande en ligne, nos équipes s’occuperont du reste !"
+  },
+  {
+    "name": "Biscuits sans sucre Digestive Diet Nature",
+    "description": "Le paquet de 400g",
+    "link": "https://www.carrefour.tn/cereales-granola-aux-4-graines-8410376023831.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376023831-1_1.webp",
+    "sku": "8410376023831",
+    "price": 10.69,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376023831-1_1.webp"
+    ],
+    "full_description": "100% naturelle, sans sucre ajouté et riche en fibres"
+  },
+  {
+    "name": "Biscuits chocolat Diet Nature",
+    "description": "Le paquet de 270g",
+    "link": "https://www.carrefour.tn/biscuits-chocolat-diet-nature-8410376024326.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376024326-1_2.webp",
+    "sku": "8410376024326",
+    "price": 13.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376024326-1_2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Levure de bière",
+    "description": "La boite de 150g",
+    "link": "https://www.carrefour.tn/levure-de-biere-8412170024496.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170024496-1.webp",
+    "sku": "8412170024496",
+    "price": 29.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170024496-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170024496-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits chocolat noisette",
+    "description": "Le paquet de 100g",
+    "link": "https://www.carrefour.tn/biscuits-chocolat-noisette-8000380148035.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8000380148035-1_1.webp",
+    "sku": "8000380148035",
+    "price": 14.42,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LOACKER",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8000380148035-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Céréales au chocolat Cécrunchy",
+    "description": "Le sachet de 100g",
+    "link": "https://www.carrefour.tn/cereales-au-chocolat-cecrunchy-6194001670448.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194001670448-1.webp",
+    "sku": "6194001670448",
+    "price": 4.29,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GEPRO'S",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194001670448-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Gaufrettes Croustina chocolat",
+    "description": "Le paquet de 33g",
+    "link": "https://www.carrefour.tn/gaufrettes-croustina-chocolat-6194008541079.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194008541079-1.webp",
+    "sku": "6194008541079",
+    "price": 0.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SAÏDA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194008541079-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits Croquettes goût noix de coco",
+    "description": "Le paquet de 110g",
+    "link": "https://www.carrefour.tn/biscuits-croquettes-gout-noix-de-coco-6194000500395.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194000500395-1_1.webp",
+    "sku": "6194000500395",
+    "price": 1.41,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "TOM",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194000500395-1_1.webp"
+    ],
+    "full_description": "Description"
+  },
+  {
+    "name": "Gaufrettes chocolat noisette",
+    "description": "Le paquet de 100g",
+    "link": "https://www.carrefour.tn/gaufrettes-chocolat-noisette-8000380003723.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8000380003723-1_1.webp",
+    "sku": "8000380003723",
+    "price": 14.42,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LOACKER",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8000380003723-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Bonbons crème caramel",
+    "description": "Le sachet de 150g",
+    "link": "https://www.carrefour.tn/bonbons-creme-caramel-4014400900880.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/4/0/4014400900880-1_1.webp",
+    "sku": "4014400900880",
+    "price": 10.09,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "WERTHER'S",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/4/0/4014400900880-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Sablé Frollini Alla Panna",
+    "description": "Le paquet de 350g",
+    "link": "https://www.carrefour.tn/sable-frollini-alla-panna-8004800006530.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8004800006530-1_1.webp",
+    "sku": "8004800006530",
+    "price": 12.74,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GASTONE LAGO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8004800006530-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Bonbons Créma",
+    "description": "Le sachet de 750g",
+    "link": "https://www.carrefour.tn/bonbons-crema-6194002460024.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194002460024_-1.webp",
+    "sku": "6194002460024",
+    "price": 9.79,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "PAPILLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194002460024_-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Chocolat aux céréales Country",
+    "description": "La tablette de 23.5g",
+    "link": "https://www.carrefour.tn/chocolat-aux-cereales-country-80177180.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/80177180-1.webp",
+    "sku": "80177180",
+    "price": 3.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "KINDER",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/80177180-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits cookies sans sucre Delifrolle",
+    "description": "Le paquet de 350g",
+    "link": "https://www.carrefour.tn/biscuits-cookies-sans-sucre-delifrolle-8004800006578.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8004800006578-1_1.webp",
+    "sku": "8004800006578",
+    "price": 12.74,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GASTONE LAGO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8004800006578-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Céréales goût cookies Cookies Mania",
+    "description": "Le sachet de 330g",
+    "link": "https://www.carrefour.tn/cereales-gout-cookies-cookies-mania-6194001660661.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194001660661-1.webp",
+    "sku": "6194001660661",
+    "price": 10.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GEPRO'S",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194001660661-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Céréales au chocolat Cookies",
+    "description": "Le paquet de 330g",
+    "link": "https://www.carrefour.tn/cereales-au-chocolat-cookies-6194001661668.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194001661668-1.webp",
+    "sku": "6194001661668",
+    "price": 11.59,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "CÉNANAN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194001661668-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Sablé Frollini Con Vova",
+    "description": "Le paquet de 350g",
+    "link": "https://www.carrefour.tn/sable-frollini-con-vova-8004800006523.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8004800006523-1_1.webp",
+    "sku": "8004800006523",
+    "price": 12.74,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GASTONE LAGO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8004800006523-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Confiture de coings",
+    "description": "La boite de 940g",
+    "link": "https://www.carrefour.tn/confiture-de-coings-6194004804024.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194004804024-1.webp",
+    "sku": "6194004804024",
+    "price": 8.69,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "ZGOLLI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194004804024-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Confiture de coings",
+    "description": "La boite de 470g",
+    "link": "https://www.carrefour.tn/confiture-de-coings-6194004804017.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194004804017-1.webp",
+    "sku": "6194004804017",
+    "price": 4.65,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "ZGOLLI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194004804017-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Confiture de coings",
+    "description": "La boite de 470g",
+    "link": "https://www.carrefour.tn/confiture-de-coings-6194003220078.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194003220078_-1.webp",
+    "sku": "6194003220078",
+    "price": 5.65,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LE PETIT PARIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194003220078_-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Break barre génoise caramel",
+    "description": "La barre de 32g",
+    "link": "https://www.carrefour.tn/break-barre-genoise-caramel-6194008554178.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194008554178-1_1_1.webp",
+    "sku": "6194008554178",
+    "price": 0.87,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SAÏDA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194008554178-1_1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Gaufrettes chocolat sans sucre Diet Nature",
+    "description": "Le paquet de 210g",
+    "link": "https://www.carrefour.tn/gaufrettes-chocolat-sans-sucre-diet-nature-8410376059397.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376037692-1_1.webp",
+    "sku": "8410376059397",
+    "price": 9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376037692-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sans sucre Tradizionale",
+    "description": "Le paquet de 280g",
+    "link": "https://www.carrefour.tn/biscuits-sans-sucre-tradizionale-8410376043686.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376043686-1_1.webp",
+    "sku": "8410376043686",
+    "price": 11,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376043686-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Cheveux d'anges sans gluten Bonta d'Italia",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/cheveux-danges-sans-gluten-bonta-ditalia-8008698004067.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8008698004067-1_2_1.webp",
+    "sku": "8008698004067",
+    "price": 8.95,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8008698004067-1_2_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Spaghetti sans gluten Bonta d'Italia",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/spaghetti-sans-gluten-bonta-ditalia-8008698010037.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8008698010037-1_1.webp",
+    "sku": "8008698010037",
+    "price": 7.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8008698010037-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Pâtes penne sans gluten Bonta d’italia",
+    "description": "Le paquet de 250g Fabriqué en Italie Sans gluten Sans blé Temps de cuisson : 10-12 minutes",
+    "link": "https://www.carrefour.tn/pates-penne-sans-gluten-bonta-ditalia-8008698010051.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8008698010051-1_1_1.webp",
+    "sku": "8008698010051",
+    "price": 7.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8008698010051-1_1_1.webp"
+    ],
+    "full_description": "Les pâtes penne sans gluten de la marque Schar sont une option délicieuse pour les personnes souffrant d'intolérance ou de sensibilité au gluten. Elles ont été fabriquées pour servir d’une solution sans gluten sans compromettre la texture ou la saveur. Les valeurs nutritionnelles de 100g de penne sans gluten Schar Les lipides 1% Graisses 0% cholestérol 0% sodium 0% Les glucides 16% Les fibres alimentaires 0% Les protéines 4 g Fer 0.3 mg Potassium 70 mg Comment cuire les pennes sans gluten Schar al dente ? En termes de goût, les pâtes penne sans gluten de Schar sont appréciées pour leur saveur neutre et leur capacité à absorber les sauces et les assaisonnements. Elles se marient bien avec une grande variété de sauces, des classiques comme la sauce tomate aux options plus créatives à base de légumes ou de fromage. Très faciles à préparer, il suffit de faire bouillir les pennes dans de l'eau salée pendant quelques minutes jusqu'à ce qu'elles soient tendres, mais encore légèrement fermes. Elles peuvent ensuite être utilisées dans une variété de recettes, des plats de pâtes traditionnels aux salades de pâtes froides. Recette de salade bio avec las penne sans gluten Schar Vos pâtes sans gluten sont déjà cuites al dente ? Place maintenant à l’assaisonnement pour obtenir une bonne salade bio. Voici les quatre étapes à suivre : Dans un grand bol, mélangez les pâtes refroidies avec des légumes croquants tels que des concombres, des tomates cerises, des poivrons et des olives. Ajoutez des herbes fraîches comme du persil ou de la menthe hachée. Préparez une vinaigrette en mélangeant de l'huile d'olive, du jus de citron, du vinaigre balsamique, du sel et du poivre. Versez la vinaigrette sur la salade et mélangez bien. Réfrigérez la salade pendant quelques heures pour permettre aux saveurs de se mélanger avant de servir. Je commande mon paquet de penne sans gluten Schar au meilleur prix en Tunisie Vous cherchez des pâtes sans gluten savoureuses et de qualité ? Carrefour.tn vous propose les produits de la marque Schar, dont le fameux paquet pennes Bonta d'Italia de 250g. Il ne suffit, en fait, de rien pour apprécier ces pâtes réputées pour leur qualité d’absorption des sauces tomates et pesto avec un assortiment vert de légumes pour une recette 100% bio. Pour faciliter votre achat, passez votre commande en ligne sur Carrefour.tn et obtenez un prix irrésistible pour vos courses de pates bio en Tunisie. Choisissez le mode de paiement et de livraison le plus convenable pour vous et finalisez votre achat en renseignant vos coordonnées de livraison, le cas échéant."
+  },
+  {
+    "name": "Pâtes Fusilli sans gluten Bonta d'Italia",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/pates-fusilli-sans-gluten-bonta-ditalia-8008698010075.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8008698010075-1_1.webp",
+    "sku": "8008698010075",
+    "price": 7.65,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8008698010075-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscottes au blé complet sans sel et sans sucre ajouté",
+    "description": "Le paquet de 240g",
+    "link": "https://www.carrefour.tn/biscottes-au-ble-complet-sans-sel-et-sans-sucre-ajoute-6194001710588.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194001710588-1.webp",
+    "sku": "6194001710588",
+    "price": 4.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SOBISCOTTES",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194001710588-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194001710588-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Huile d'olive extra vierge",
+    "description": "La boîte de 400g",
+    "link": "https://www.carrefour.tn/champignons-pieds-et-morceaux-bio-6191461100744.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191461100744-1.webp",
+    "sku": "6191461100744",
+    "price": 12.89,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "TERROLIVA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191461100744-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191461100744-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Huile d'olive bio",
+    "description": "La bouteille de 500ml",
+    "link": "https://www.carrefour.tn/huile-dolive-bio-6194061400832.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194061400832-1_3.webp",
+    "sku": "6194061400832",
+    "price": 18.49,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "RUSPINA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194061400832-1_3.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Galette aux céréales sans gluten",
+    "description": "Le sachet de 135g",
+    "link": "https://www.carrefour.tn/galette-aux-cereales-sans-gluten-8412170019935.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170019935-1_1.webp",
+    "sku": "8412170019935",
+    "price": 14.42,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170019935-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Marmelade d'abricots au fructose sans sucre ajouté",
+    "description": "Le pot de 325g",
+    "link": "https://www.carrefour.tn/biscuits-8412170001893.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170001893-1_1.webp",
+    "sku": "8412170001893",
+    "price": 13.49,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Petit Déjeuner",
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170001893-1_1.webp"
+    ],
+    "full_description": "Les biscuits digestifs aux canneberges Santiveri sont de délicieux biscuits complets aux canneberges, idéaux pour le petit-déjeuner ou à tout moment de la journée. Ils sont fabriqués avec de la farine de blé complet enrichie en acide folique. Ces biscuits ont une teneur élevée en fibres, ce qui est idéal pour favoriser un bon transit intestinal, et ils ne contiennent pas de sucres ajoutés, de lactose, de produits laitiers ou d'œufs."
+  },
+  {
+    "name": "Pâtes Anellini sans gluten Bonta d'Italia",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/pates-anellini-sans-gluten-bonta-ditalia-8008698004074.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8008698004074-1_2.webp",
+    "sku": "8008698004074",
+    "price": 8.95,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8008698004074-1_2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Flocons de seigle",
+    "description": "Le sachet de 500g",
+    "link": "https://www.carrefour.tn/flocons-de-seigle-3273120010823.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3273120010823-1_1.webp",
+    "sku": "3273120010823",
+    "price": 16.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "CELNAT",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3273120010823-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Céréales muesli canneberges et goji",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/cereales-muesli-canneberges-et-goji-8595229917830.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/5/8595229917830-1.webp",
+    "sku": "8595229917830",
+    "price": 14.95,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/5/8595229917830-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/8/5/8595229917830-2.webp",
+      "https://www.carrefour.tn/media/catalog/product/8/5/8595229917830-3.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Flocons 5 céréales bio",
+    "description": "Le sachet de 500g",
+    "link": "https://www.carrefour.tn/flocons-5-cereales-bio-3273120011141.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3273120011141-1.webp",
+    "sku": "3273120011141",
+    "price": 19.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "CELNAT",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3273120011141-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscottes sans sel",
+    "description": "Le paquet de 240g",
+    "link": "https://www.carrefour.tn/biscottes-sans-sel-6191461000020.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191461000020-1.webp",
+    "sku": "6191461000020",
+    "price": 4.29,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BLÉ DORÉ",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191461000020-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191461000020-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits aux céréales fruits et fibres",
+    "description": "Le paquet de 300g",
+    "link": "https://www.carrefour.tn/biscuits-aux-cereales-fruits-et-fibres-8410376040425.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376040425-1.webp",
+    "sku": "8410376040425",
+    "price": 10.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376040425-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Muffins Noglut nature sans gluten",
+    "description": "Le paquet de 170g",
+    "link": "https://www.carrefour.tn/muffins-noglut-nature-sans-gluten-8412170029514.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170029514-1.webp",
+    "sku": "8412170029514",
+    "price": 14.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170029514-2.webp",
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170029514-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Son de blé",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/son-de-ble-3273120012001.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3273120012001-1.webp",
+    "sku": "3273120012001",
+    "price": 10.45,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "CELNAT",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3273120012001-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Huile d'olive bio",
+    "description": "La bouteille de 750ml",
+    "link": "https://www.carrefour.tn/huile-dolive-bio-6191523801046.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191523801046-1.webp",
+    "sku": "6191523801046",
+    "price": 22.49,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "AL JAZIRA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191523801046-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Confiture",
+    "description": "Le pot de 280g",
+    "link": "https://www.carrefour.tn/confiture-8412170033672.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170033672-1_1.webp",
+    "sku": "8412170033672",
+    "price": 20.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "DENTALIFE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170033672-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Petits flocons d'avoine",
+    "description": "Le pot de 325g",
+    "link": "https://www.carrefour.tn/petits-flocons-davoine-3273120011165.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3273120011165-1.webp",
+    "sku": "3273120011165",
+    "price": 21.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3273120011165-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Sorgho moulu",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/sorgho-moulu-6194023500532.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194023500532.webp",
+    "sku": "6194023500532",
+    "price": 8.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194023500532.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Huile d'olive extra vierge biologique",
+    "description": "La bouteille de 250ml",
+    "link": "https://www.carrefour.tn/huile-dolive-extra-vierge-biologique-6194061401105.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194061401105-1.webp",
+    "sku": "6194061401105",
+    "price": 10.06,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "RUSPINA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194061401105-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits à la vanille sans sucre ajouté Diet Nature",
+    "description": "Le paquet de 210g",
+    "link": "https://www.carrefour.tn/biscuits-a-la-vanille-sans-sucre-ajoute-diet-nature-8410376059380.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376017694-1_1.webp",
+    "sku": "8410376059380",
+    "price": 9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "DENTALIFE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376017694-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Boisson végétale soja nature bio sans sucres ajoutés",
+    "description": "La brique de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegetale-3229820019604.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3229820019604-1.webp",
+    "sku": "3229820019604",
+    "price": 18.49,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BJORG",
+    "rating": null,
+    "categories": [
+      "Épicerie Salée",
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten",
+      "Produits Asiatiques"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3229820019604-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Toast léger sans gluten",
+    "description": "Le paquet de 100g",
+    "link": "https://www.carrefour.tn/toast-leger-sans-gluten-8412170009646.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170009646-1.webp",
+    "sku": "8412170009646",
+    "price": 7.86,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170009646-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170009646-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sans gluten Maria Santiveri",
+    "description": "Le paquet de biscuits de 180 g",
+    "link": "https://www.carrefour.tn/biscuits-sans-gluten-maria-santiveri-8412170011434.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170011434-1.webp",
+    "sku": "8412170011434",
+    "price": 7.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170011434-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170011434-2.webp"
+    ],
+    "full_description": "Riche en fibres Sans gluten Sans huile de palme Sans œuf"
+  },
+  {
+    "name": "Biscuits sans sucre ajouté sans lactose Cookisanas",
+    "description": "Le paquet de 150g",
+    "link": "https://www.carrefour.tn/biscuits-sans-sucre-ajoute-sans-lactose-cookisanas-8412170025783.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170025783-1.webp",
+    "sku": "8412170025783",
+    "price": 8.19,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Petit Déjeuner",
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170025783-2.webp",
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170025783-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Levure pâtissière diététique et sans gluten",
+    "description": "Le paquet de 10 sachets de 80g",
+    "link": "https://www.carrefour.tn/levure-patissiere-dietetique-et-sans-gluten-6191476700076.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191476700076-1_1.webp",
+    "sku": "6191476700076",
+    "price": 5.85,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "IBN HAYYAN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191476700076-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Couscous sans gluten",
+    "description": "Le sachet de 300g",
+    "link": "https://www.carrefour.tn/chips-6192421112135.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6192421112135-1.webp",
+    "sku": "6192421112135",
+    "price": 7.79,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GLUZEN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192421112135-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192421112135-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits traditionnels sans gluten",
+    "description": "Le sachet de 250g",
+    "link": "https://www.carrefour.tn/biscuits-traditionnels-sans-gluten-6192421112050.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6192421112050-1.webp",
+    "sku": "6192421112050",
+    "price": 8.6,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GLUZEN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192421112050-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192421112050-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits aux sésames sans gluten",
+    "description": "Le sachet de 250g",
+    "link": "https://www.carrefour.tn/biscuits-aux-sesames-sans-gluten-6192421112067.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6192421112067-1.webp",
+    "sku": "6192421112067",
+    "price": 8.73,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GLUZEN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192421112067-1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192421112067-2.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sans sucre ajouté Muesli",
+    "description": "Le paquet de 190g",
+    "link": "https://www.carrefour.tn/biscuits-sans-sucre-ajoute-muesli-8412170026872.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170022423-1.webp",
+    "sku": "8412170026872",
+    "price": 9.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170022423-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sans sucre Diet Nature María",
+    "description": "Le paquet de 400g",
+    "link": "https://www.carrefour.tn/biscuits-sans-sucre-diet-nature-maria-8410376010701.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376010701-1.webp",
+    "sku": "8410376010701",
+    "price": 10.75,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376010701-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits aux céréales sans sucre",
+    "description": "Le paquet de 300g",
+    "link": "https://www.carrefour.tn/biscuits-aux-cereales-sans-sucre-8002590043353.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8002590043353-1.webp",
+    "sku": "8002590043353",
+    "price": 20.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Petit Déjeuner",
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8002590043353-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sans sucre",
+    "description": "Le paquet de 400g",
+    "link": "https://www.carrefour.tn/biscuits-sans-sucre-8002590043544.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8002590043544-1.webp",
+    "sku": "8002590043544",
+    "price": 17.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "MISURA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8002590043544-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits digestifs aux canneberges sans sucre",
+    "description": "Le paquet de 190g",
+    "link": "https://www.carrefour.tn/biscuits-digestifs-aux-canneberges-sans-sucre-8412170026995.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170026841-1.webp",
+    "sku": "8412170026995",
+    "price": 10.43,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Bio, Sans Gluten et Diététique",
+      "Digestif",
+      "Digestif Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170026841-1.webp"
+    ],
+    "full_description": "Les biscuits digestifs aux canneberges Santiveri sont de délicieux biscuits complets aux canneberges, idéaux pour le petit-déjeuner ou à tout moment de la journée. Ils sont fabriqués avec de la farine de blé complet enrichie en acide folique. Ces biscuits ont une teneur élevée en fibres, ce qui est idéal pour favoriser un bon transit intestinal, et ils ne contiennent pas de sucres ajoutés, de lactose, de produits laitiers ou d'œufs."
+  },
+  {
+    "name": "Galettes Digestives au cacao sans sucre",
+    "description": "Le paquet de 200g",
+    "link": "https://www.carrefour.tn/galettes-digestives-au-cacao-sans-sucre-8412170028579.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170028579-1.webp",
+    "sku": "8412170028579",
+    "price": 10.35,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Digestif",
+      "Digestif Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170028579-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Galettes Digestives sans sucre",
+    "description": "Le paquet de 190g",
+    "link": "https://www.carrefour.tn/galettes-digestives-sans-sucre-8412170021648.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170021648-1.webp",
+    "sku": "8412170021648",
+    "price": 9.39,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Digestif",
+      "Digestif Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170021648-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Galettes Digestives à l'avoine sans sucre",
+    "description": "Le paquet de 190g",
+    "link": "https://www.carrefour.tn/galettes-digestives-a-lavoine-sans-sucre-8412170027329.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170027107-1.webp",
+    "sku": "8412170027329",
+    "price": 9.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Bio, Sans Gluten et Diététique",
+      "Digestif",
+      "Digestif Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170027107-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits aux pépites de chocolat sans sucre",
+    "description": "Le paquet de 185g",
+    "link": "https://www.carrefour.tn/biscuits-aux-pepites-de-chocolat-sans-sucre-8412170029002.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170029002-1.webp",
+    "sku": "8412170029002",
+    "price": 15.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170029002-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sans gluten",
+    "description": "Le paquet de 100g",
+    "link": "https://www.carrefour.tn/biscuits-sans-gluten-8412170029415.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170029415-1.webp",
+    "sku": "8412170029415",
+    "price": 5.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170029415-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Boisson végétale à l'amande bio",
+    "description": "La brique de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegetale-a-lamande-bio-3229820787015.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3229820787015.webp",
+    "sku": "3229820787015",
+    "price": 23.4,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BJORG",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3229820787015.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits à l'orange sans gluten Digestive",
+    "description": "Le paquet de 195g",
+    "link": "https://www.carrefour.tn/biscuits-a-lorange-sans-gluten-digestive-8412170033627.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170033627-1_1.webp",
+    "sku": "8412170033627",
+    "price": 9.19,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170033627-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sandwich au cacao fourrés à la crème sans sucre ajouté",
+    "description": "Le paquet de 210g",
+    "link": "https://www.carrefour.tn/biscuits-sandwich-au-cacao-fourres-a-la-creme-sans-sucre-ajoute-8410376044393.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376044393-1.webp",
+    "sku": "8410376044393",
+    "price": 13.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376044393-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Tartelettes sans sucre 32% chocolat Ronditas Diet Nature",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/tartelettes-sans-sucre-32-chocolat-ronditas-diet-nature-8410376029079.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376029079-1_1.webp",
+    "sku": "8410376029079",
+    "price": 12.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "VAGA DAIRY",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376029079-1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Pâtes Penne Rigate sans gluten Divella",
+    "description": "Le paquet de 400 g 70% farine de maïs, 25,5% farine de riz, émulsifiant E471. Temps de cuisson : 9-10 minutes",
+    "link": "https://www.carrefour.tn/pates-penne-rigate-sans-gluten-divella-8005121044270.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8005121044270-1.webp",
+    "sku": "8005121044270",
+    "price": 12.89,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "DIVELLA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8005121044270-1.webp"
+    ],
+    "full_description": "Ces pâtes Penne Rigate Divella sont un type de pâtes courtes et tubulaires, avec des bords coupés en diagonale pour leur donner une forme de plume. Cette version est sans gluten, idéale pour les personnes souffrant d'intolérance ou de sensibilité au gluten. Elles sont fabriquées à partir d'un mélange de farines sans gluten, en l’occurrence la farine de maïs et la farine de riz, pour une texture et un goût authentiques qui vous transportera immédiatement dans les douceurs italiennes. Les 5 avantages de manger des penne rigate sans gluten ? Les pâtes penne rigate sans gluten de la marque Divella se prêtent à toutes les recettes, des plus simples aux plus élaborées. Elles sont, ainsi, parfaites pour absorber les sauces riches et crémeuses ou pour être utilisées dans des salades de pâtes. Les pâtes sans gluten sont une alternative pour les personnes souffrant d'intolérance ou de sensibilité au gluten, qui est une protéine présente dans de nombreuses céréales comme le blé, l'orge et le seigle. Choisir les pennes rigate sans gluten de Divella, c’est faire le choix de manger plus sain et de : Réduire les symptômes de l'intolérance au gluten : Les personnes atteintes de la maladie cœliaque ou d'une sensibilité au gluten peuvent souffrir de symptômes tels que des douleurs abdominales, de la diarrhée, de la fatigue et une perte de poids. Éviter le gluten peut vous aider à réduire ces symptômes. Éviter les aliments transformés : De nombreuses pâtes traditionnelles contiennent des ingrédients transformés, des conservateurs et des additifs qui peuvent être nocifs pour la santé. Les pâtes sans gluten, quant à elles, sont souvent fabriquées à partir d'ingrédients naturels et sains. Diversifier votre alimentation : En éliminant les aliments contenant du gluten de leur alimentation, vous serez tentés par l’exploration de nouveaux aliments et de nouvelles recettes pour diversifier leur régime alimentaire. Améliorer la digestion : Certaines personnes peuvent avoir des difficultés à digérer le gluten, ce qui peut entraîner une inflammation de l'intestin et des problèmes digestifs. En évitant le gluten, vous améliorez votre digestion et votre confort intestinal. Maintenir un poids équilibré : Les penne rigate sans gluten peuvent vous aider à maintenir un poids équilibré en évitant les aliments transformés riches en glucides raffinés et en privilégiant les aliments complets et riches en fibres. Pour une alimentation saine à l’italienne Manger les pâtes penne rigate sans gluten Divella est recommandé lorsque vous souffrez d’intolérance ou de sensibilité au gluten, tout comme pour enrichir votre régime alimentaire en mangeant plus naturel et sain. Les valeurs nutritionnelles des penne rigate sans gluten Divella Energie 356 Kcal Matières graisses 1,5 g Dont : Acides grasses saturés 0,59 g Glucides 78,6 g Dont : Sucre 0,55 g Protéines 6,2 g Fibres 1,65 g Sel 0,003 g Ces apports concernent une quantité de 100 g de ces pâtes sans gluten Divella. La marque italienne informe, entre autres, que ce produit peut contenir des traces de soja et de moutarde. La conservation Une fois acheté, le paquet de penne rigate sans gluten est à conserver à l'abri de la chaleur et de la lumière du soleil, soit loin des environnements humides. Idée de recette pour une salade penne rigate sans gluten Bon, léger et sans gluten, ces pâtes au forme de plume de Divella séduisent aussi pour la variété de plats qu’elles permettent de composer. Afin de faire voyager votre appétit en Italie, Carrefour.tn vous suggère cette recette de salade penne rigate du chef italien Carra. Les ingrédients 1 paquet de 400 g pâtes sans gluten Divella 300 g de pommes de terre bouillie 1 échalote 150 g d’haricots verts bouillis 150 g de tomates 150 g de concombres Huile d'olive extra vierge Basilic Sel, selon le goût La méthode de préparation Très rapide à préparer – en moyenne 15 minutes – et idéale pour 4 personnes, cette recette ne nécessite aucun effort. Pour la faire, commencez par versez les penne rigate dans une grande quantité d'eau salée. Pendant ce temps, coupez en dés les pommes de terre, les concombres et les tomates et mettez-les dans un grand bol. Ajoutez les haricots verts et l'échalote hachée. Égouttez les pâtes et ajoutez-les aux autres ingrédients, versez l'huile d'olive, ajoutez quelques feuilles de basilic et mélangez bien le tout. Servez et garnissez d'une feuille de basilic et d'un filet d'huile d’olive. Bon appétit ! Je commande mon paquet de penne sans gluten Divella sur Carrefour.tn Vous pouvez désormais commander vos courses en ligne sur Carrefour.tn. Nous mettons à votre disposition deux modes de livraison, à savoir le retrait au magasin Carrefour le plus proche de vous sous 2 heures ou la livraison à domicile. Il ne vous reste qu’à ajouter vos paquets de penne rigate sans gluten Divella au panier et de confirmer votre commande. Nos équipes s’occuperont du reste !"
+  },
+  {
+    "name": "Spaghetti sans gluten Divella",
+    "description": "Le paquet de 400 g Fait en farine de maïs et farine de riz Temps de cuisson : 8 minutes",
+    "link": "https://www.carrefour.tn/spaghetti-sans-gluten-divella-8005121044089.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8005121044089-1.webp",
+    "sku": "8005121044089",
+    "price": 12.89,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "DIVELLA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8005121044089-1.webp"
+    ],
+    "full_description": "Divella revisite la forme de pâtes par excellence dans sa recette sans gluten pour permettre à tous de savourer une délicieuse assiette de spaghetti en toute sérénité ! Les valeurs nutritionnelles des spaghettis sans gluten Divella Glucides 78,6 g Gras 1,5 g Protéines 6,2 g Sucres 0,5 g Fibres 1,6 g Valeur énergétique 356 kcal Ces apports correspondent à 100 g de pâtes Spaghetti. Idée recette de spaghetti maïs et riz à la bolognaise Si vous êtes un amateur passionné de pâtes, et surtout de Spaghetti, vous serez ravi de savoir que grâce aux paquets de qualité premium de Divella, vous pouvez préparer de délicieux Spaghetti en quelques minutes seulement. Ces pâtes garantissent une cuisson parfaite et un plaisir gustatif incomparable. Que faut-il prévoir en ingrédients ? Voici une recette simple pour préparer des spaghettis sans gluten à la bolognaise : Ingrédients 400 g de Spaghetti sans gluten Divella 500 g de viande hachée 1 oignon 1 carotte 1 branche de céleri 400 g de coulis de tomates Huile d'olive extra-vierge Sel et poivre La préparation des spaghettis sans gluten à bolognaise : Épluchez et hachez finement l'oignon, la carotte et le céleri. Dans une grande poêle, faites chauffer un peu d'huile d'olive et faites revenir les légumes hachés jusqu'à ce qu'ils soient tendres. Ajoutez la viande hachée et faites-la dorer à feu vif, en remuant régulièrement. Ajoutez le coulis de tomates, salez et poivrez à votre goût. Baissez le feu et laissez mijoter la sauce pendant environ 30 minutes, en remuant de temps en temps. Pendant ce temps, faites cuire les Spaghetti dans une grande quantité d'eau salée selon les instructions sur l'emballage, en veillant à ce qu'ils restent \"al dente\". Égouttez les pâtes et ajoutez-les à la poêle avec la sauce. Remuez bien pour enrober les pâtes de sauce. Servez immédiatement avec un peu de parmesan râpé et quelques feuilles de basilic frais, si vous le souhaitez. Bon appétit ! Je commande mes spaghettis sans gluten en ligne Si vous souhaitez déguster cette délicieuse recette de Spaghetti à la Bolognaise sans gluten, vous pouvez commander dès maintenant votre paquet de Spaghetti sans gluten Divella sur Carrefour.tn. Vous avez le choix entre deux options de livraison : le retrait en magasin ou la livraison à domicile. Il vous suffit de choisir l'option qui vous convient le mieux, de sélectionner votre mode de paiement et de confirmer votre commande. Vous pourrez ainsi savourer ces spaghettis sans gluten Divella directement chez vous."
+  },
+  {
+    "name": "Edulcorant Sucre Via",
+    "description": "Le paquet de 180g",
+    "link": "https://www.carrefour.tn/edulcorant-sucre-via-6194014010729.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194014010729-1.webp",
+    "sku": "6194014010729",
+    "price": 19.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "STEVIA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194014010729-1.webp"
+    ],
+    "full_description": "Description"
+  },
+  {
+    "name": "Thé et infusions",
+    "description": "Le paquet de 70g",
+    "link": "https://www.carrefour.tn/the-et-infusions-6191475500196.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500196-1.webp",
+    "sku": "6191475500196",
+    "price": 6.23,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500196-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Thé et infusions",
+    "description": "Le paquet de 60g",
+    "link": "https://www.carrefour.tn/the-et-infusions-6191475500189.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500189-1.webp",
+    "sku": "6191475500189",
+    "price": 6.18,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500189-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Thé et infusions",
+    "description": "Le paquet de 50g",
+    "link": "https://www.carrefour.tn/the-et-infusions-6191475500172.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500172-1.webp",
+    "sku": "6191475500172",
+    "price": 8.69,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500172-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Boisson vegan à l'avoine sans sucre ajouté",
+    "description": "La brique de 33cl",
+    "link": "https://www.carrefour.tn/boisson-vegan-a-lavoine-sans-sucre-ajoute-6223003804602.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/2/6223003804602-1.webp",
+    "sku": "6223003804602",
+    "price": 9.49,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "MCVITIE'S",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/2/6223003804602-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Couscous sans gluten",
+    "description": "Le paquet de 360g",
+    "link": "https://www.carrefour.tn/couscous-sans-gluten-6191476700083.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191476700083-1.webp",
+    "sku": "6191476700083",
+    "price": 7.39,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "IBN HAYYAN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191476700083-1.webp"
+    ],
+    "full_description": "Description Teneur pour 100g: Énergie (kcal): 360kcal (1528 kJ) Protéines : 7,5g Glucides : 77g Lipides : 1,8g Dont les acides gras saturés : 0,4g Fibres alimentaires: 3,2g Sel: 0,4g"
+  },
+  {
+    "name": "Sucralose en gouttes",
+    "description": "Le flacon de 10ml",
+    "link": "https://www.carrefour.tn/sauce-et-condiments-6192010301049.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6192010301049-1.webp",
+    "sku": "6192010301049",
+    "price": 5.08,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "DORETTE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192010301049-1.webp"
+    ],
+    "full_description": "2 gouttes remplacent 1 morceau de sucre : 10 ml = 200 gouttes"
+  },
+  {
+    "name": "Son d'avoine bio",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/son-davoine-bio-3273120014814.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3273120014814-1.webp",
+    "sku": "3273120014814",
+    "price": 14.69,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "CELNAT",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Digestif",
+      "Digestif Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3273120014814-1.webp"
+    ],
+    "full_description": "Description Teneur pour 100g: Énergie (kcal): 374kcal Énergie: 1 56 kJ (374 kcal): 1 560kj Matières grasses / Lipides: 7,7g dont Acides gras saturés :1,4g Glucides: 56,7g dont Sucres: 0,9g Fibres alimentaires: 13,5g Protéines : 12,7g Sel: 0,0 g Sodium: 0,004 g"
+  },
+  {
+    "name": "Graines de chia",
+    "description": "Le sachet de 175g",
+    "link": "https://www.carrefour.tn/graines-de-chia-6191446709672.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191446709672-1.webp",
+    "sku": "6191446709672",
+    "price": 11.69,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "REINE DES GRAINES",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191446709672-1.webp"
+    ],
+    "full_description": "Description Des graines brunes minuscules avec un goût peu prononcé tout en restant agréable. Ajoutées à des liquides, elles changent de texture et deviennent gélatineuses et douces. Ces petites graines pleines de bienfaits sont un véritable super aliment à la richesse nutritionnelle impressionnante. Prisées dans de nombreux régimes, les graines de chia sont peu calorique et un véritable coupe-faim. Elles s’utilisent facilement dans l’alimentation quotidienne. En pudding, avec vos mueslis, smoothies ou dans du pain, saupoudrées sur vos salades ou vos yaourts ou dans vos desserts (crèmes, cookies, muffins…), elles apportent avec elles de quoi varier et enrichir vos recettes."
+  },
+  {
+    "name": "Lentilles bio",
+    "description": "Le sachet de 1Kg",
+    "link": "https://www.carrefour.tn/lentilles-bio-6191455700851.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191455700851-1.webp",
+    "sku": "6191455700851",
+    "price": 5.29,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "EL FIRMA BIO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191455700851-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Quinoa blanc",
+    "description": "Le paquet de 175g",
+    "link": "https://www.carrefour.tn/biscuits-6191446709603.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191446709603-1.webp",
+    "sku": "6191446709603",
+    "price": 14.39,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "REINE DES GRAINES",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191446709603-1.webp"
+    ],
+    "full_description": "Description Des graines blondes minuscules prisées pour leurs nombreuses qualités nutritionnelles comme gustatives. Elles sont appréciées pour leur léger et délicat goût de noisette et leurs prodigieux effets sur la santé. Très digestes, sans gluten, pauvres en lipides et réunissent l’ensemble des acides aminés essentiels pour l’organisme, ces graines miraculeuses sont extrêmement polyvalentes. Le quinoa est une véritable graine de santé ! Elle convient à tous, notamment aux végétariens, aux nourrissons, aux femmes enceintes et aux intolérants au gluten en leur apportant une sécurité extrême. Elles se cuisinent facilement, comme une céréale, s’accommodent en risotto ou salade et peuvent remplacer les féculents et le riz qui accompagnent vos plats."
+  },
+  {
+    "name": "Galette de riz avec sel",
+    "description": "Le flacon de 90ml",
+    "link": "https://www.carrefour.tn/galette-de-riz-avec-sel-6191462700011.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191462700011.webp",
+    "sku": "6191462700011",
+    "price": 5.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "HEADLIGHT",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191462700011.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Galette de riz sans sel",
+    "description": "Le paquet de 100g",
+    "link": "https://www.carrefour.tn/galette-de-riz-sans-sel-6191462700028.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191462700028.webp",
+    "sku": "6191462700028",
+    "price": 5.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "HEADLIGHT",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191462700028.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Spaghetti bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/spaghetti-bio-6194043403646.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194043403646.webp",
+    "sku": "6194043403646",
+    "price": 2.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "WARDA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194043403646.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Boisson végétale",
+    "description": "La brique de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegetale-3229820784946.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/1/_/1_6_2.webp",
+    "sku": "3229820784946",
+    "price": 29.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BJORG",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/1/_/1_6_2.webp"
+    ],
+    "full_description": "Description"
+  },
+  {
+    "name": "Biscuit tout chocolat sablito",
+    "description": "Le paquet de 128g",
+    "link": "https://www.carrefour.tn/biscuit-tout-chocolat-sablito-6194008533630.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194008533630_1.webp",
+    "sku": "6194008533630",
+    "price": 2.14,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SAÏDA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten",
+      "Les Promotions du Moment",
+      "Les Produits Alimentaires",
+      "Mes produits d'épicerie"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194008533630_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sans sucre Digestive Diet Nature",
+    "description": "Le paquet de 216g",
+    "link": "https://www.carrefour.tn/biscuits-sans-sucre-digestive-diet-nature-8410376042498.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376042498.webp",
+    "sku": "8410376042498",
+    "price": 11.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Bio, Sans Gluten et Diététique",
+      "Digestif",
+      "Digestif Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376042498.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Confiture de citron bio",
+    "description": "Le bocal de 220g",
+    "link": "https://www.carrefour.tn/confiture-de-citron-bio-6191475500240.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500240.webp",
+    "sku": "6191475500240",
+    "price": 9.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500240.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Galettes Dorada Diet nature sans sucre",
+    "description": "Le paquet de 750g",
+    "link": "https://www.carrefour.tn/galettes-dorada-diet-nature-sans-sucre-8410376009408.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376009408.webp",
+    "sku": "8410376009408",
+    "price": 10.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376009408.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits chocolat et soja Diet nature sans sucre",
+    "description": "Le paquet de 16 pièces de144g",
+    "link": "https://www.carrefour.tn/biscuits-chocolat-et-soja-diet-nature-sans-sucre-8410376037821.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376037821.webp",
+    "sku": "8410376037821",
+    "price": 9.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376037821.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Cookies chip choco Diet nature sans sucre",
+    "description": "Le paquet de 125g",
+    "link": "https://www.carrefour.tn/cookies-chip-choco-diet-nature-sans-sucre-8410376009415.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376009415.webp",
+    "sku": "8410376009415",
+    "price": 7.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376009415.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Sorgho sans gluten",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/sorgho-sans-gluten-6192421112128.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6192421112128.webp",
+    "sku": "6192421112128",
+    "price": 14.61,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GLUZEN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192421112128.webp"
+    ],
+    "full_description": "Description Sorgho sans gluten"
+  },
+  {
+    "name": "Graines de chia",
+    "description": "Le sachet de 175g",
+    "link": "https://www.carrefour.tn/graines-de-chia-3229820789002.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3229820789002.webp",
+    "sku": "3229820789002",
+    "price": 22.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BJORG",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3229820789002.webp"
+    ],
+    "full_description": "Des graines brunes minuscules avec un goût peu prononcé tout en restant agréable. Ajoutées à des liquides, elles changent de texture et deviennent gélatineuses et douces. Ces petites graines pleines de bienfaits sont un véritable super aliment à la richesse nutritionnelle impressionnante. Prisées dans de nombreux régimes, les graines de chia sont peu calorique et un véritable coupe-faim. Elles s’utilisent facilement dans l’alimentation quotidienne. En pudding, avec vos mueslis, smoothies ou dans du pain, saupoudrées sur vos salades ou vos yaourts ou dans vos desserts (crèmes, cookies, muffins…), elles apportent avec elles de quoi varier et enrichir vos recettes."
+  },
+  {
+    "name": "Féculents",
+    "description": "Le paquet de 200g",
+    "link": "https://www.carrefour.tn/feculents-3229820796550.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3229820796550.webp",
+    "sku": "3229820796550",
+    "price": 22.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BJORG",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3229820796550.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits sans sucre Tradizionale",
+    "description": "Le paquet de 280g",
+    "link": "https://www.carrefour.tn/biscuits-sans-sucre-tradizionale-8410376033267.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8410376033267.webp",
+    "sku": "8410376033267",
+    "price": 12.2,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8410376033267.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Quinoa blanc",
+    "description": "Le sachet de 175g",
+    "link": "https://www.carrefour.tn/quinoa-blanc-3229820793689.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3229820793689.webp",
+    "sku": "3229820793689",
+    "price": 22.49,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BJORG",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3229820793689.webp"
+    ],
+    "full_description": "Des graines blondes minuscules prisées pour leurs nombreuses qualités nutritionnelles comme gustatives. Elles sont appréciées pour leur léger et délicat goût de noisette et leurs prodigieux effets sur la santé. Très digestes, sans gluten, pauvres en lipides et réunissent l’ensemble des acides aminés essentiels pour l’organisme, ces graines miraculeuses sont extrêmement polyvalentes. Le quinoa est une véritable graine de santé ! Elle convient à tous, notamment aux végétariens, aux nourrissons, aux femmes enceintes et aux intolérants au gluten en leur apportant une sécurité extrême. Elles se cuisinent facilement, comme une céréale, s’accommodent en risotto ou salade et peuvent remplacer les féculents et le riz qui accompagnent vos plats."
+  },
+  {
+    "name": "Galette de riz avec sel",
+    "description": "Le paquet de 100g",
+    "link": "https://www.carrefour.tn/galette-de-riz-avec-sel-6191475500318.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500318.webp",
+    "sku": "6191475500318",
+    "price": 20.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "HEADLIGHT",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500318.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Quinoa blanc bio",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/quinoa-blanc-bio-6191475500271.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500271.webp",
+    "sku": "6191475500271",
+    "price": 20.13,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500271.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Lentilles bio",
+    "description": "Le paquet de 300g",
+    "link": "https://www.carrefour.tn/lentilles-bio-6191475500066.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500066.webp",
+    "sku": "6191475500066",
+    "price": 10.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "A'TERRA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500066.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Préparation pâtisserie",
+    "description": "Le paquet de 300g",
+    "link": "https://www.carrefour.tn/preparation-patisserie-6191475500141.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500141.webp",
+    "sku": "6191475500141",
+    "price": 4.79,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GLUZEN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500141.webp"
+    ],
+    "full_description": "Sans gluten"
+  },
+  {
+    "name": "Graines de chia bio",
+    "description": "Le paquet de 240g",
+    "link": "https://www.carrefour.tn/biscottes-6191475500325.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500325.webp",
+    "sku": "6191475500325",
+    "price": 21.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500325.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscuits au cacao sans gluten Digestive",
+    "description": "Le paquet de 200g",
+    "link": "https://www.carrefour.tn/biscuits-au-cacao-sans-gluten-digestive-6191475500059.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500059.webp",
+    "sku": "6191475500059",
+    "price": 6.3,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500059.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Mélange de farine sans gluten pour gâteaux",
+    "description": "Le sachet de 1Kg",
+    "link": "https://www.carrefour.tn/melange-de-farine-sans-gluten-pour-gateaux-6191475500202.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500202.webp",
+    "sku": "6191475500202",
+    "price": 6.49,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500202.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Mélange de farine pour pain sans gluten",
+    "description": "Le paquet de 1Kg",
+    "link": "https://www.carrefour.tn/melange-de-farine-pour-pain-sans-gluten-6191475500097.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500097.webp",
+    "sku": "6191475500097",
+    "price": 3.2,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SCHÄR",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500097.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Flocons de seigle",
+    "description": "Le sachet de 500g",
+    "link": "https://www.carrefour.tn/flocons-de-seigle-8436546055075.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8436546055075.webp",
+    "sku": "8436546055075",
+    "price": 9.82,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SURF",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8436546055075.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Pâte penne bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/pate-penne-bio-6194043403622.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194043403622.webp",
+    "sku": "6194043403622",
+    "price": 2.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "WARDA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194043403622.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Couscous bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/couscous-bio-6194011812807.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194011812807.webp",
+    "sku": "6194011812807",
+    "price": 3.29,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "DIARI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194011812807.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Chorba d'orge Bio précuite – 500 g",
+    "description": "Le Paquet de 500g Fait en Orge biologique décortiquée qu’est riche en vitamines B et E Produit 100% tunisien, certifiéBIO par CCPB Code TO297. Temps de cuisson : 8-10 minutes Marque : Napolis",
+    "link": "https://www.carrefour.tn/chorba-dorge-bio-precuite-500-g-6194041301395.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041301395.webp",
+    "sku": "6194041301395",
+    "price": 7.25,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041301395.webp"
+    ],
+    "full_description": "Chorba d'Orge Bio 500g - Napolis Carrefour Tunisie met en vente le paquet de 500g de chorba d’orge bio de la marque Napolis . C’est un produit 100% issu de l’agriculture biologique tunisienne, disponible dans notre sélection de produits bio sans gluten . Cette soupe précuite est idéale pour les personnes atteintes de la maladie cœliaque ou d'une sensibilité au gluten non cœliaque. Tableau des valeurs nutritionnelles Valeurs Pour 100g Valeur énergétique 75 kcal Protéines 14 g Fibres 5,5 g Magnésium 2 mg Fer 3 mg Comment conserver votre paquet de chorba d’orge Napolis ? Garder à l’abri de la lumière et de l’humidité. Bien fermer avec une pince si le paquet est déjà entamé. Comment préparer un bon plat de chorba d’orge bio ? Vous cherchez à vous préparer une soupe gourmande ? Voici une recette simple et savoureuse à essayer chez vous. Ingrédients nécessaires : 200 g de soupe d’orge bio Napolis 1 oignon, haché 2 carottes, coupées en dés 2 tomates, pelées et coupées en dés 1 courgette, coupée en dés 400 g de pois chiches cuits 100 g d'épinards frais 3 cuillères à soupe d'huile d'olive 1 cuillère à café de curcuma en poudre 1 cuillère à café de cumin en poudre 1 cuillère à café de paprika Sel et poivre Coriandre fraîche, pour la garniture Étapes de préparation : Rincez les grains d'orge à l'eau froide et égouttez-les. Faites chauffer l'huile d'olive dans une casserole à feu moyen. Ajoutez l'oignon et faites-le revenir jusqu'à ce qu'il soit translucide. Ajoutez les carottes, les tomates et la courgette, et laissez mijoter jusqu'à ce qu'ils ramollissent légèrement. Ajoutez les 200 g d’orge et mélangez doucement. Assaisonnez avec le curcuma, le cumin, le paprika, le sel et le poivre. Versez 1,5 litre d'eau pour couvrir les ingrédients. Portez à ébullition, puis réduisez le feu et laissez mijoter jusqu'à ce que l'orge soit tendre. Ajoutez les pois chiches et les épinards, puis laissez cuire quelques minutes supplémentaires. Servez chaud avec de la coriandre fraîche pour la garniture. Cette recette de chorba d'orge bio sans gluten est délicieuse, nourrissante et parfaite pour un repas sain et réconfortant. Commandez en ligne sur Carrefour Tunisie Envie de préparer cette savoureuse chorba ? Commandez dès maintenant votre paquet de 500g de soupe d'orge bio Napolis sur Carrefour.tn. Deux options sont disponibles pour récupérer votre commande : Retrait au magasin Carrefour le plus proche sous 2 heures. Livraison rapide à domicile."
+  },
+  {
+    "name": "Galettes Dorada Diet nature sans sucre",
+    "description": "Le paquet de 330g",
+    "link": "https://www.carrefour.tn/galettes-dorada-diet-nature-sans-sucre-6191475500080.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500080.webp",
+    "sku": "6191475500080",
+    "price": 12.75,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GULLON",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500080.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Sorgho sans gluten",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/sorgho-sans-gluten-6191455700806.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191455700806.webp",
+    "sku": "6191455700806",
+    "price": 11.97,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "EL FIRMA BIO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191455700806.webp"
+    ],
+    "full_description": "Sorgho sans gluten"
+  },
+  {
+    "name": "Granola aux framboises et fraises Fit",
+    "description": "Le sachet de 300g",
+    "link": "https://www.carrefour.tn/granola-aux-framboises-et-fraises-fit-5900617037213.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900617037213.webp",
+    "sku": "5900617037213",
+    "price": 17.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900617037213.webp"
+    ],
+    "full_description": "Sans sucre ajouté"
+  },
+  {
+    "name": "Boisson végétale",
+    "description": "La brique de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegetale-5900617040985.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900617040985_1.webp",
+    "sku": "5900617040985",
+    "price": 14.95,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LOVEGE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900617040985_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Pain de mie régime",
+    "description": "Le sachet de 14 transches",
+    "link": "https://www.carrefour.tn/pain-de-mie-regime-6191427600769.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191427600769.webp",
+    "sku": "6191427600769",
+    "price": 3.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "MAMA MIA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191427600769.webp"
+    ],
+    "full_description": "."
+  },
+  {
+    "name": "Bsissa d'avoine",
+    "description": "Le paquet de 400g",
+    "link": "https://www.carrefour.tn/chips-6194041302286.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041302286_1.webp",
+    "sku": "6194041302286",
+    "price": 15.69,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302286_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Farine d'orge",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/farine-dorge-6194041302200.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041302200_1.webp",
+    "sku": "6194041302200",
+    "price": 5.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302200_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Céréales nature fitness",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/cereales-nature-fitness-6194041302125.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/c/e/cereales-fitness-napolis-nature.jpg.webp",
+    "sku": "6194041302125",
+    "price": 7.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/c/e/cereales-fitness-napolis-nature.jpg.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Flocon d'avoine",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/flocon-davoine-6194041302170.html",
+    "image": "",
+    "sku": "6194041302170",
+    "price": 8.26,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302170_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Huile d'Olive",
+    "description": "La boite de 400g",
+    "link": "https://www.carrefour.tn/huile-dolive-6191520003238.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191520003238_1.webp",
+    "sku": "6191520003238",
+    "price": 13.87,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Épicerie Salée",
+      "Thon et Sardine",
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191520003238_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Harissa bèrbère",
+    "description": "Le pot de 320g",
+    "link": "https://www.carrefour.tn/harissa-berbere-6191497200074.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191497200074_1.webp",
+    "sku": "6191497200074",
+    "price": 7.29,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "FLIFLA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191497200074_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Barre de céréales",
+    "description": "Le paquet de 23,5g",
+    "link": "https://www.carrefour.tn/barre-de-cereales-5900020025050.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900020025050_1.webp",
+    "sku": "5900020025050",
+    "price": 3.3,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "FITNESS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900020025050_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Cake sans gluten",
+    "description": "Le sachet de 180g",
+    "link": "https://www.carrefour.tn/cake-sans-gluten-6192421112043.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6192421112043_1.webp",
+    "sku": "6192421112043",
+    "price": 7.45,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GLUZEN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192421112043_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Fondant chocolat sans sucre",
+    "description": "Le paquet de 300g",
+    "link": "https://www.carrefour.tn/fondant-chocolat-sans-sucre-6191402803451.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191402803451_1.webp",
+    "sku": "6191402803451",
+    "price": 13.95,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "DR.OETKER",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191402803451_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Sauce et condiments",
+    "description": "Le paquet de 450g",
+    "link": "https://www.carrefour.tn/sauce-et-condiments-6192421112036.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6192421112036_1.webp",
+    "sku": "6192421112036",
+    "price": 11.25,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Gâteaux Moelleux",
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192421112036_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Céréales",
+    "description": "Le paquet de 350g",
+    "link": "https://www.carrefour.tn/cereales-6191402803246.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191402803246_1.webp",
+    "sku": "6191402803246",
+    "price": 13.6,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Gâteaux Moelleux",
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191402803246_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Couscous fin sans gluten",
+    "description": "Le paquet de 400g",
+    "link": "https://www.carrefour.tn/couscous-fin-sans-gluten-6191455500055.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/z/e/zefzae.webp",
+    "sku": "6191455500055",
+    "price": 8.39,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LORIZO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/z/e/zefzae.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Flocon d'avoine",
+    "description": "",
+    "link": "https://www.carrefour.tn/flocon-davoine-6191408700198.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191408700198_1_1.webp",
+    "sku": "6191408700198",
+    "price": 4.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "EDEN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191408700198_1_1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191408700198_1_1_1.webp"
+    ],
+    "full_description": "Le paquet de 400g"
+  },
+  {
+    "name": "biscuits cookies aux pépites de chocolat",
+    "description": "Le paquet de 140g",
+    "link": "https://www.carrefour.tn/biscuits-cookies-aux-pepites-de-chocolat-6191307402384.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191307402384_1_1.webp",
+    "sku": "6191307402384",
+    "price": 2.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LBM",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191307402384_1_1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191307402384_1_1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Boîte surprise Racing care",
+    "description": "",
+    "link": "https://www.carrefour.tn/boite-surprise-racing-care-6191596300910.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191596300910_1_1.webp",
+    "sku": "6191596300910",
+    "price": 7.29,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "DANA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191596300910_1_1.webp",
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191596300910_1_1_1.webp"
+    ],
+    "full_description": "La pièce"
+  },
+  {
+    "name": "Bonbons aux fruits rouge",
+    "description": "La boite de 42g",
+    "link": "https://www.carrefour.tn/bonbons-aux-fruits-rouge-6194017507523.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194017507523-1.webp",
+    "sku": "6194017507523",
+    "price": 2.98,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194017507523-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Bonbons au cocktail de fruits",
+    "description": "La boite de 42g",
+    "link": "https://www.carrefour.tn/bonbons-au-cocktail-de-fruits-6194017507530.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194017507530-1.webp",
+    "sku": "6194017507530",
+    "price": 3.32,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194017507530-1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Bonbons à la menthe wintergreen light",
+    "description": "La boite de 42g",
+    "link": "https://www.carrefour.tn/bonbons-la-menthe-wintergreen-light-6194017507547.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194017507547.webp",
+    "sku": "6194017507547",
+    "price": 2.98,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194017507547.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Bonbons kolalas",
+    "description": "",
+    "link": "https://www.carrefour.tn/bonbons-kolalas-8691216104396.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/6/8691216104396.webp",
+    "sku": "8691216104396",
+    "price": 7.35,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "HARIBO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/6/8691216104396.webp"
+    ],
+    "full_description": "Le sachet de 80g"
+  },
+  {
+    "name": "Bonbons à la menthe light",
+    "description": "La boite de 42g",
+    "link": "https://www.carrefour.tn/bonbons-la-menthe-light-6194017507554.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194017507554.webp",
+    "sku": "6194017507554",
+    "price": 2.98,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194017507554.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Céréales au chocolat Space Ball",
+    "description": "Le paquet de 325g",
+    "link": "https://www.carrefour.tn/cereales-au-chocolat-space-ball-8691707190471.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/6/8691707190471-1.webp",
+    "sku": "8691707190471",
+    "price": 13.53,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "OZMO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/6/8691707190471-1.webp"
+    ],
+    "full_description": "éréales complètes de blé et de maïs avec cacao : farine de blé complet (contient du gluten) (33%), sucre, farine de maïs (20%), poudre de cacao (7%), farine de riz, sirop de glucose, huile végétale (palme), poudres à lever (carbonate de calcium - e170, phosphate trisodique - e339), sel, émulsifiants (mono et diglycérides d'acides gras végétaux - e471, lécithine végétale (tournesol) - e322), dextrose, extrait de malt (contient du gluten), arôme artificiel (vanilline), vitamines : vitamine C, niacine, acide pantothénique, riboflavine (b2), vitamine b6, thiamine (vitamine b1), acide folique, vitamine b12, minéraux : calcium et fer"
+  },
+  {
+    "name": "Chamia nature",
+    "description": "La boite de 700g Ingrédients: Pâte de Sésame, sucre, sirop de glucose, émulsifiant végétale (E471), agent moussant; extrait de racines saponaires, acidifiant: acide citrique, Vanilline, arôme identique nature",
+    "link": "https://www.carrefour.tn/chamia-nature-6194036801398.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194036801398_1_1.webp",
+    "sku": "6194036801398",
+    "price": 14.85,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "YA MAL CHAM",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194036801398_1_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Cookies aux pépites de chocolat blanc sans sucre ajouté",
+    "description": "Le paquet de 130g",
+    "link": "https://www.carrefour.tn/cookies-aux-pepites-de-chocolat-blanc-sans-sucre-ajoute-5902379165838.html",
+    "image": "",
+    "sku": "5902379165838",
+    "price": 11.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BERGEN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5902379165838.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Crème à tartiner minceur sans sucre",
+    "description": "Le bocal de 350g",
+    "link": "https://www.carrefour.tn/creme-tartiner-minceur-sans-sucre-6191307402476.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/l/b/lbm.webp",
+    "sku": "6191307402476",
+    "price": 13.69,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LBM",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/l/b/lbm.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Boisson vegan à l'avoine sans gluten sans sucre Barsita",
+    "description": "Le paquet de 1L",
+    "link": "https://www.carrefour.tn/boisson-vegan-lavoine-sans-gluten-sans-sucre-barsite-5900617041104.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900617041104_1.webp",
+    "sku": "5900617041104",
+    "price": 14.95,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LOVEGE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900617041104_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Farine pour crêpe sans gluten",
+    "description": "Le paquet de 300g",
+    "link": "https://www.carrefour.tn/farine-pour-crepe-sans-gluten-6192421112319.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6192421112319.webp",
+    "sku": "6192421112319",
+    "price": 8.23,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie salée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6192421112319.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Graine de chia bio",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/graine-de-chia-bio-8412170034938.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8412170034938.webp",
+    "sku": "8412170034938",
+    "price": 29.85,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTIVERI",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8412170034938.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Lait de coco bio sans sucre",
+    "description": "Le paquet de 1L",
+    "link": "https://www.carrefour.tn/lait-de-coco-bio-sans-sucre-3229820797922.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/3/2/3229820797922.webp",
+    "sku": "3229820797922",
+    "price": 14.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BJORG",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/3/2/3229820797922.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Mix de 5 Farine sans gluten",
+    "description": "Le sachet de 750g",
+    "link": "https://www.carrefour.tn/mix-de-5-farine-sans-gluten-6191462700110.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191462700110.webp",
+    "sku": "6191462700110",
+    "price": 20.29,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Sans gluten",
+      "Epicerie sucrée Sans gluten"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191462700110.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Glace au chocolat belgium sans sucre ajouté",
+    "description": "",
+    "link": "https://www.carrefour.tn/glace-au-chocolat-belgium-sans-sucre-ajoute-6191575201153.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191575201153.webp",
+    "sku": "6191575201153",
+    "price": 17.49,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "MANEKEN",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191575201153.webp"
+    ],
+    "full_description": "Description Le pot de 500ml"
+  },
+  {
+    "name": "Biscuits fins bio",
+    "description": "Le paquet de 185g",
+    "link": "https://www.carrefour.tn/biscuits-fins-bio-6191327600500.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191327600500.webp",
+    "sku": "6191327600500",
+    "price": 2.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "BISKART",
+    "rating": null,
+    "categories": [
+      "Épicerie Sucrée",
+      "Biscuits",
+      "Biscuits Cookies",
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191327600500.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Borghol nature bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/borghol-nature-bio-6194041300220.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041300220.webp",
+    "sku": "6194041300220",
+    "price": 7.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041300220.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Couscous de blé nature bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/couscous-de-ble-nature-bio-6194041301517.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041301517.webp",
+    "sku": "6194041301517",
+    "price": 8.15,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041301517.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Taboulé nature bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/taboule-nature-bio-6194041300237.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041300237.webp",
+    "sku": "6194041300237",
+    "price": 7.99,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041300237.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Pâtes fusili bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/ptes-fusili-bio-6194043403639.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194043403639.webp",
+    "sku": "6194043403639",
+    "price": 2.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "WARDA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194043403639.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Champignon de Paris pieds et morceaux bio",
+    "description": "La boîte de 200g",
+    "link": "https://www.carrefour.tn/champignon-de-paris-pieds-et-morceaux-bio-8435307403711.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/4/8435307403711.webp",
+    "sku": "8435307403711",
+    "price": 12.24,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "AYECUE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/4/8435307403711.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Mayonnaise light",
+    "description": "La bocal de 250ml",
+    "link": "https://www.carrefour.tn/mayonnaise-light-8710448563945.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/7/8710448563945.webp",
+    "sku": "8710448563945",
+    "price": 6.49,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "REMIA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/7/8710448563945.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Café d'orge bio substitue de café bio",
+    "description": "Sans caféine",
+    "link": "https://www.carrefour.tn/cafe-dorge-bio-substitue-de-cafe-bio-6194041302132.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041302132.webp",
+    "sku": "6194041302132",
+    "price": 6.2,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302132.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Café cœur de dattes bio",
+    "description": "Le paquet de 250g",
+    "link": "https://www.carrefour.tn/cafe-cur-de-dattes-bio-6194041302149.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041302149.webp",
+    "sku": "6194041302149",
+    "price": 5.85,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302149.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Céréales cranberry",
+    "description": "Le paquet de 225g",
+    "link": "https://www.carrefour.tn/cereales-cranberry-5900617030788.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900617030788.webp",
+    "sku": "5900617030788",
+    "price": 9.72,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900617030788.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Céréales strawberry",
+    "description": "Le paquet de 225g",
+    "link": "https://www.carrefour.tn/cereales-strawberry-5900617030795.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900617030795.webp",
+    "sku": "5900617030795",
+    "price": 9.72,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "SANTE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900617030795.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Flocon d'orge",
+    "description": "Le sachet de 250g",
+    "link": "https://www.carrefour.tn/flocon-dorge-6194041302156.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041302156.webp",
+    "sku": "6194041302156",
+    "price": 5.7,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302156.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Tisane circulation fluide",
+    "description": "Le paquet de 60g",
+    "link": "https://www.carrefour.tn/tisane-circulation-fluide-6191475500219.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500219_1.webp",
+    "sku": "6191475500219",
+    "price": 4.25,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie sucrée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500219_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Pâtes spaghetti integrales bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/ptes-spaghetti-integrales-bio-8007290335005.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8007290335005.webp",
+    "sku": "8007290335005",
+    "price": 7.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GRANORO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8007290335005.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Pâtes maccheroncini integrales bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/ptes-maccheroncini-integrales-bio-8007290335104.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8007290335104.webp",
+    "sku": "8007290335104",
+    "price": 7.65,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GRANORO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8007290335104.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Pâtes penne rigate integrales bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/ptes-penne-rigate-integrales-bio-8007290335081.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/8/0/8007290335081.webp",
+    "sku": "8007290335081",
+    "price": 7.9,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "GRANORO",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/8/0/8007290335081.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Bssissa d'orge",
+    "description": "Le paquet de 400g",
+    "link": "https://www.carrefour.tn/bssissa-dorge-6194041302279.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041302279.webp",
+    "sku": "6194041302279",
+    "price": 8.55,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302279.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Graines de fénugrec",
+    "description": "Le paquet de 300g",
+    "link": "https://www.carrefour.tn/graines-de-fenugrec-6191475500028.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6191475500028.webp",
+    "sku": "6191475500028",
+    "price": 6.29,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "A'TERRA",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6191475500028.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Biscotte nature sans sel sans sucre",
+    "description": "Le paquet de 240g",
+    "link": "https://www.carrefour.tn/biscotte-nature-sans-sel-sans-sucre-6194020400538.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194020400538.webp",
+    "sku": "6194020400538",
+    "price": 4.79,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LE BOULANGER",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Sans Sucre ajouté"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194020400538.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Pain de mie fitness",
+    "description": "Le paquet de 15 tranches",
+    "link": "https://www.carrefour.tn/pain-de-mie-fitness-6194020400774.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194020400774.webp",
+    "sku": "6194020400774",
+    "price": 2.69,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Diététique",
+      "Diététique  Nature"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194020400774.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Farine de blé dur intégral bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/farine-de-ble-dur-integral-bio-6194041302187.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041302187_1.webp",
+    "sku": "6194041302187",
+    "price": 6.59,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302187_1.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Farine bise de blé dur bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/farine-bis-de-ble-dur-bio-6194041302194.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041302194.webp",
+    "sku": "6194041302194",
+    "price": 6.59,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302194.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Farine de blé bicéréale bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/farine-de-ble-bicereale-bio-6194041302217.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041302217.webp",
+    "sku": "6194041302217",
+    "price": 6.5,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302217.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Farine enrichie au blé germé bio",
+    "description": "Le paquet de 500g",
+    "link": "https://www.carrefour.tn/farine-enrichie-au-ble-germe-bio-6194041302231.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/6/1/6194041302231.webp",
+    "sku": "6194041302231",
+    "price": 6.59,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "NAPOLIS",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/6/1/6194041302231.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Galette de riz - 22cm",
+    "description": "Le sachet de 375g",
+    "link": "https://www.carrefour.tn/galette-de-riz-22cm-93856996627.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/9/3/93856996627.webp",
+    "sku": "93856996627",
+    "price": 21.49,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": ".",
+    "rating": null,
+    "categories": [
+      "Épicerie Salée",
+      "Pâtes Couscous et Riz",
+      "Riz",
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Epicerie salée bio",
+      "Produits Asiatiques"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/9/3/93856996627.webp"
+    ],
+    "full_description": ""
+  },
+  {
+    "name": "Boisson vegan avoine barista sans sucre ajouté",
+    "description": "La bouteille de 33cl",
+    "link": "https://www.carrefour.tn/boisson-vegan-avoine-barista-sans-sucre-ajoute-5900617045287.html",
+    "image": "https://www.carrefour.tn/media/catalog/product/5/9/5900617045287.webp",
+    "sku": "5900617045287",
+    "price": 5.09,
+    "discount_price": null,
+    "discount_amount": null,
+    "currency": "TND",
+    "stock_status": "IN_STOCK",
+    "brand": "LOVEGE",
+    "rating": null,
+    "categories": [
+      "Bio, Sans Gluten et Diététique",
+      "Bio",
+      "Boissons bio"
+    ],
+    "images": [
+      "https://www.carrefour.tn/media/catalog/product/5/9/5900617045287.webp"
+    ],
+    "full_description": ""
+  }
+]

@@ -1,0 +1,10 @@
+node_modules/
+pos-app/node_modules/
+pos-app/dist/
+pos-app/dist-electron/
+pos-app/release/
+pos-app/resources/*.enc
+pos-app/data/*.db
+pos-app/data/*.db.tmp
+pos-app/data/*.bak
+*.log
